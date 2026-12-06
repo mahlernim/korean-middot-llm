@@ -1,0 +1,9 @@
+model,subset,n,em_dash_prevalence_pct,middle_dot_prevalence_pct,em_dash_per_1k,middle_dot_per_1k,en_dash_per_1k,colon_per_1k,parenthesis_per_1k,comma_per_1k,hyphen_per_1k
+claude-opus-5,All benchmark prompts (n=199),199,60.3015,67.3367,3.3547,5.055,0.5179,5.5683,11.7599,21.4115,10.275
+claude-opus-5,Opus 5 em dash prompts (n=120),120,100.0,70.0,4.3584,5.067,0.4525,5.2158,11.6701,21.2861,9.7767
+claude-opus-5-5,All benchmark prompts (n=199),199,5.5276,40.7035,0.1567,2.1728,0.6947,8.7383,9.6732,19.6181,13.7003
+claude-opus-5-5,Opus 5 em dash prompts (n=120),120,6.6667,49.1667,0.1432,2.3322,0.7638,8.3742,9.6494,19.292,12.9364
+claude-sonnet-5-5,All benchmark prompts (n=199),199,2.0101,41.7085,0.152,2.4681,0.4012,8.0914,9.0033,23.952,13.3681
+claude-sonnet-5-5,Opus 5 em dash prompts (n=120),120,2.5,46.6667,0.1557,2.7042,0.4097,7.7929,9.1286,23.7966,12.6358
+claude-haiku-5-5,All benchmark prompts (n=199),199,2.0101,35.6784,0.0593,2.115,0.112,9.5734,9.0661,20.313,12.6042
+claude-haiku-5-5,Opus 5 em dash prompts (n=120),120,2.5,44.1667,0.0709,2.1704,0.0886,9.2663,9.6915,20.1449,11.924

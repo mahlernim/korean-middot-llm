@@ -1,0 +1,17 @@
+genre,tier,period,n,included,prevalence_pct,ci_lo_pct,ci_hi_pct,density_per_1k
+Hotel reviews (MAiDE-up),Everyday digital,Published 2025,1000,0,0.0,0.0,0.3827,0.0
+Online messenger (NIKL OM),Everyday digital,2021,23730,4,0.0169,0.0066,0.0433,0.0006
+App Store mobile reviews,Everyday digital,2025-2026,27177,7,0.0258,0.0125,0.0532,0.0065
+"Essays, poems and abstracts (KatFish)",Everyday digital,Published 2025,470,1,0.2128,0.0376,1.1952,0.0051
+GitHub issues and PRs (pre-LLM),Everyday digital,2018-2022,6692,22,0.3288,0.2172,0.4973,0.0515
+Online postings (NIKL OPM 2022),Everyday digital,2022,17466,87,0.4981,0.404,0.614,0.0814
+Wikipedia introductions (paired),Community and academic,2022-10,4488,185,4.1221,3.5786,4.744,0.7886
+Wikipedia introductions (paired),Community and academic,2026-12,4488,186,4.1444,3.5994,4.7678,0.779
+Wikipedia new articles,Community and academic,2025-2026,3000,101,3.3667,2.7785,4.0741,0.5128
+KCI academic abstracts,Community and academic,2018-2022,21124,2262,10.7082,10.2983,11.1324,0.4948
+KCI academic abstracts,Post-2025 real-world,2026,3420,1354,39.5906,37.9642,41.2405,2.7922
+Online newspapers (CC-News),Institutional edited,2018-2022,21078,9168,43.4956,42.8276,44.166,1.9091
+Online newspapers (CC-News),Post-2025 real-world,2026H1,9742,5517,56.6311,55.6445,57.6124,2.7573
+Newspaper body (NIKL cross-check),Institutional edited,2021,29988,17320,57.7564,57.1964,58.3145,2.7375
+Government policy news (korea.kr),Institutional edited,2018-2022,1297,1084,83.5775,81.4626,85.4941,5.5811
+Government policy news (korea.kr),Institutional edited,2025-2026,443,394,88.9391,85.6769,91.5317,7.0006

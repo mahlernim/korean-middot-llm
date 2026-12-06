@@ -1,0 +1,2776 @@
+{
+  "arena_dataset": "lmarena-ai/arena-human-preference-140k",
+  "note": "Chatbot Arena human prompt texts are not redistributed. Use scripts/reconstruct_arena_prompts.py to recover exact texts by arena_row_id and verify prompt_sha256.",
+  "benchmark_prompts_200": [
+    {
+      "prompt_id": "a000",
+      "arena_row_id": "435f6032-3421-4b85-ae36-64d04701cc5d",
+      "prompt_sha256": "006846a75f30d711b395da861847ff80bcd2bec74cdf4e700f8a12b439987d8d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a001",
+      "arena_row_id": "db9b1c4e-7a11-4380-8d82-7cf53ec71014",
+      "prompt_sha256": "00f47a6fe8b1a4a5520f9f0c18d95c88f658d5d115bd692296d7b9cd20502315",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a002",
+      "arena_row_id": "ddaada4a-8b33-4757-a13a-8cfb7c4cc323",
+      "prompt_sha256": "0124090a6ad2e95c64e88a32979984325bd84ccb0504edbdb9f1149bc42d83a5",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a003",
+      "arena_row_id": "95347e3a-7695-4b47-b4bf-6d61cd1d4803",
+      "prompt_sha256": "01b2ede86e4a1dc66f680167f14dc8798264628dadee26169b20bdd2be109baa",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a004",
+      "arena_row_id": "dd5fd843-6a05-4b45-9a23-94304bd5eefe",
+      "prompt_sha256": "02d17d0e06a18cd463eeb73b4096074a27cb32310a3487df16d5d544ef73c136",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a005",
+      "arena_row_id": "f8d83396-909b-4218-9325-d56eba645537",
+      "prompt_sha256": "0362f399ce3f1768fb4ddbd0c5f02720cbff249b177043029690e9ee688d1dd9",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a006",
+      "arena_row_id": "b78d8015-a896-4a4a-ba3c-ecc5d1564e58",
+      "prompt_sha256": "05047a371cbfc22dd318fb2ab61d9db8cc000ce0956c06e42ee80644518e1191",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a007",
+      "arena_row_id": "3b3a0581-91c5-43a7-a7b5-1ece0342beed",
+      "prompt_sha256": "0c4b76f3754034a5a48e056104d30498c921c66ed654f51ca01524a203a49228",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a008",
+      "arena_row_id": "61fa95a4-b086-43b7-a632-fe2bd7a4883c",
+      "prompt_sha256": "1370131999a8a807bf8b79b59caf35d913e7bf0740cf73fdb666d7b7053ca705",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a009",
+      "arena_row_id": "e1c062b6-665e-4446-ad54-69a38f5126f8",
+      "prompt_sha256": "13c857c373aacb05dea12a0f2e6e8fa23ca76c18212c9081241e6e64d0523414",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a010",
+      "arena_row_id": "96eebc00-d158-4d09-8642-6a80885d6d43",
+      "prompt_sha256": "154516b137e9ff20e0f282955f7a6e608edcc335a37beb8fd0e7798bda39c85d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a011",
+      "arena_row_id": "95a52f35-80df-489d-bcd4-2da5cbec2261",
+      "prompt_sha256": "154a0fc1cd22f691f98c556437e663f357c7d156a6c974c6028c51d8b5df086b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a012",
+      "arena_row_id": "ca8d43f5-3675-487f-a7e3-67ce20646035",
+      "prompt_sha256": "18c179deeb19150e9857e878cd4ccb9d5d8ae9ddc6fa649c2369d36b17ac6e79",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a013",
+      "arena_row_id": "ad9b9f33-e46c-4fb6-bf6f-161fa18cd67d",
+      "prompt_sha256": "1a0d1a5518547090679c68639ae3bbfa8535d6450889fee7f4643b4f1244ba48",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a014",
+      "arena_row_id": "0fa1f437-c0a3-42c8-83dd-f3d2b914c783",
+      "prompt_sha256": "1af9a9af7c3b48ebd5078c11214b275215fa7dd51aec0e4ad86b5108081fc3d0",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a015",
+      "arena_row_id": "50cdb2f5-1613-4fac-af46-8e2a839e31ac",
+      "prompt_sha256": "1b42caa157759aecbfbdbbf17b46d5d03f94325b1f33bba8d40d4b133ad5a677",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a016",
+      "arena_row_id": "f77bfd82-40ef-4696-ad77-640a5b0ea99d",
+      "prompt_sha256": "1b5ed5ba127bf31e3a5321695ce48bb9dc3408ff3e894262c966e7a08a5ac713",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a017",
+      "arena_row_id": "7173b5d5-d18e-40c2-87de-a0c5aebd55d7",
+      "prompt_sha256": "231d16a366ade07cfc1d24da067805da11ef778f7d163026eca05aded9702962",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a018",
+      "arena_row_id": "2503434a-afeb-47a4-b44b-06de0bae557f",
+      "prompt_sha256": "2360acc0bff9253a0addeb6525bbefd587baa2e2b1a893e77dd52a686f448c54",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a019",
+      "arena_row_id": "bdc91ab3-0c31-402f-a01b-b8220e630064",
+      "prompt_sha256": "28a70f8ab0d9d8663f02294764e2ec8cded9f6826e29d9bf26ba3dbacba00c10",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a020",
+      "arena_row_id": "7b4fee60-b9b3-48d3-927b-361f1aef8875",
+      "prompt_sha256": "28b83b40614567f327e0aa50657778883366eeddb6878377841f273245fdc847",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a021",
+      "arena_row_id": "030338c1-5b75-4a4a-b890-aace7871d51b",
+      "prompt_sha256": "2ba07608d308a4284a0a5095ebe709350c28e98233c8646a6c65a248159eb780",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a022",
+      "arena_row_id": "d3561f59-7e42-4c88-b960-66148062f2aa",
+      "prompt_sha256": "2d4b90f509ada2f82e6ef94c8ed8b8703ba63417b91373c57dbbc0d7bec3ccd5",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a023",
+      "arena_row_id": "996905b9-26fd-4585-8fff-230ac93e043f",
+      "prompt_sha256": "2dc6edd9128f7762c8bd8daa4d3bd38cfd6821ed88b2872d7f983fefabb9e909",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a024",
+      "arena_row_id": "9fc933b3-9564-4ed6-9cbb-dde5e29bbc8b",
+      "prompt_sha256": "2fa5ba61184e6a118aae7162cd61e1d8bce10e4f8f29fa732e19b6083b48d481",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a025",
+      "arena_row_id": "a9579ca8-3d61-4216-9cf4-b1da35561c94",
+      "prompt_sha256": "3020fc76da046d303c1412297c148c0018e9b008c7226893450a9ed759bda754",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a026",
+      "arena_row_id": "d14b10eb-338f-4059-87f1-393016358ff3",
+      "prompt_sha256": "39bd48cf30c77ce1de24ec6b31d6f14ed0f2c243dc1acd68efba0e61ad055011",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a027",
+      "arena_row_id": "7d869681-1673-4f95-9125-1771a623f4ac",
+      "prompt_sha256": "3cc708bce6a00cbfe9d8344d1cfec2ecbb218adea026d00b09752f3d9589e693",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a028",
+      "arena_row_id": "722cefc2-c348-4569-95e3-942ccba09ace",
+      "prompt_sha256": "3d73b6506fcc533b7dcd44f67cc81e7f607cc460be6c55274ce98a3313e3f4f7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a029",
+      "arena_row_id": "27d1c586-31c4-49ab-9c68-d455f5163637",
+      "prompt_sha256": "3dd7404a73ae6cb3a20bea91f1a341b757cd631476d825833a909ff65f66cad0",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a030",
+      "arena_row_id": "c3271d0c-65f8-4444-b99b-9e5568229e0d",
+      "prompt_sha256": "41597abe5ea8ededed1190898363d613d94cd52c6e1b40e3e0061662259ae7b8",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a031",
+      "arena_row_id": "5a10d00f-fe0b-4243-82f8-56684d9b0609",
+      "prompt_sha256": "47902f54da82ee4edf428d2b18ae88e8846e1fa7f0f2ba4a7c99ea02e6fc1777",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a032",
+      "arena_row_id": "45cda60f-8e1e-4353-b691-9b4ab913fd63",
+      "prompt_sha256": "48226435381ab04b4d3a0aae1f219992310d6026c15f66336e59c1f3a5285a0c",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a033",
+      "arena_row_id": "b39b7bfd-3867-4937-977f-fdbce8072abd",
+      "prompt_sha256": "48b6600eb7e957cc982740188721df57fea3e89a1b976c6795cc48aa3252a888",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a034",
+      "arena_row_id": "d645157b-0450-4031-a3eb-ac554256f7d1",
+      "prompt_sha256": "4a3a57fc57e52ed1e23133f72fc8c96d350456658fddaf3fd56689806ded2713",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a035",
+      "arena_row_id": "f75836be-83c0-4c1b-9e96-ef35b5885d14",
+      "prompt_sha256": "4d000736e52d0ba1eedabd487aff3b191fed36f3cd14bf1de88604c9fbdf45f7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a036",
+      "arena_row_id": "9fef2ff1-b0d7-4004-bfc2-7a2cdc4cd2f1",
+      "prompt_sha256": "4db38be34b8257616bf2bc26c647b5b3d58811ca2bd30e9a93dc38bfe7c88b98",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a037",
+      "arena_row_id": "801d64c7-b78f-4920-8da0-c3db539b1c94",
+      "prompt_sha256": "4f56b628f169abd58a5c945969e497654cdd97b166ab3eb7509335526e498fe5",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a038",
+      "arena_row_id": "0272cc63-a8bd-4155-b4e5-496582f9b69d",
+      "prompt_sha256": "4f9b9259f11e121c6ab5e2c13d562c30906bb607482763f2e9bcad7ef1b4c332",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a039",
+      "arena_row_id": "6350e4f2-898d-4898-a76b-c8dd50a77ad2",
+      "prompt_sha256": "4fc0205f703443ea67203a29bc98596165cc9e72495b2b2cc9f9d4341c85fc51",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a040",
+      "arena_row_id": "e3751927-6cd1-48e9-bc25-4ac26ce11de2",
+      "prompt_sha256": "513647d378bf73506cbd601abe5c4f9db6ce07bbaa59a656f4350dc25fe8df20",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a041",
+      "arena_row_id": "12e824da-89e3-407e-ae74-dd204799c55e",
+      "prompt_sha256": "51e058655789c5af7f2d68b36ba828a595e3c5085f7e8003d103c8b7dc61951a",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a042",
+      "arena_row_id": "6116ceb1-5923-44f2-82e3-436d98ec1cdd",
+      "prompt_sha256": "5236d966b13026d42a1e8ae48c560fa6069ba21748bbbfd18b4897b20b87165d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a043",
+      "arena_row_id": "24427663-ddb8-4a77-92e8-f7f2d2ff110a",
+      "prompt_sha256": "52b1412ccd1c0367f182a1e03efda5a867f49d6306f80a405530b377cd012b52",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a044",
+      "arena_row_id": "4614b03f-0491-47e6-96a3-604c31b0837f",
+      "prompt_sha256": "530081e27347f6a4f47e87b9d2fefb4b798a6f9722cf62467838802b5326c2c1",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a045",
+      "arena_row_id": "55dc8474-ab62-42f6-9dcf-48d053fe08e0",
+      "prompt_sha256": "5340ace78ac742be20e7860e85e549a62edd01b74d2d42c29dfb78508301c20c",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a046",
+      "arena_row_id": "0adb29e7-4329-4819-95c7-568b067d8f51",
+      "prompt_sha256": "54e98d4f4ab856ab8eeff891878e29ddf1385c92ef01c1b90c80d6fec8e34937",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a047",
+      "arena_row_id": "538b943b-66d7-4ab6-81ba-9ed7a2e50010",
+      "prompt_sha256": "559a22991755aaab38ee86da8a7df242c1f1cb72a68985db66c6259496636812",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a048",
+      "arena_row_id": "005c372f-5b02-404b-bf2a-ca5fac2e08b3",
+      "prompt_sha256": "5655782877c8654871b5063eb729c6a598b917ad91542bdd7136a8d90f250099",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a049",
+      "arena_row_id": "7273c7be-9b74-4c5c-83ba-a9fd26f5b898",
+      "prompt_sha256": "57a46f85ee80ddb8e0ce3714817d86560cf9754ccecc91e252875524db226fb7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a050",
+      "arena_row_id": "c8ed50d4-6cff-4b40-adb2-6c3449a49d59",
+      "prompt_sha256": "58e287a65a6f863027b9d08929f03829ae364e49dcfa4cd163757c362eaffc2e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a051",
+      "arena_row_id": "318c0b82-7970-4b56-a75d-4dbac3284a73",
+      "prompt_sha256": "5d8934b0e1ca1f9898889d9527c82fc9de41ae90e4f90bd0ecaccf9e88ccd571",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a052",
+      "arena_row_id": "b325c0cd-674c-47c1-b47d-04b54e1f4da0",
+      "prompt_sha256": "611851fe04dd7636c32b39fe2efd3547958fd70c182fa610317e93f58efccafc",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a053",
+      "arena_row_id": "9527631c-b82a-4443-a0f6-d835c7eeb273",
+      "prompt_sha256": "628dbd7b2d7d2179f6f50a7d7866fc92920797f94541fca3b3e035bca136326e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a054",
+      "arena_row_id": "489d8551-90c7-45b8-bc73-e7a6af9b369c",
+      "prompt_sha256": "632cedc05eef0cf133a36c8926d8bf31501fef81bb7dce7c34da77860e2ac8d5",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a055",
+      "arena_row_id": "49173079-76e3-44eb-866e-8728ca0c909b",
+      "prompt_sha256": "637690c6313690482696aa36540d99f8981f4664cae2033471f3bacd0cf48bac",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a056",
+      "arena_row_id": "670e72c1-13b4-46f8-8968-3d6f9464a675",
+      "prompt_sha256": "638c3d6cf8f7da69c75db6d379ee214649035febf4aa73e14d4d7b2dd3045c7b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a057",
+      "arena_row_id": "e9cff60e-1468-4878-b221-dab22b6c234b",
+      "prompt_sha256": "64c815c893608fbc25dbe4c5730ca5768330173cb8e63f8cc8331eac5422f0a6",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a058",
+      "arena_row_id": "36c0aa89-3cd3-4c27-a261-3cc45fff833e",
+      "prompt_sha256": "65ba32d56c23c49377346411320178fdb7cd48456942987545c743aa719c0b05",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a059",
+      "arena_row_id": "27fdeef9-3c92-4467-996c-531287d0cec7",
+      "prompt_sha256": "67fd25dbe8fc749a5921526fb4540524163f8150b74b0ffae65a23939d043c6e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a060",
+      "arena_row_id": "8bab204f-3350-43e6-99fb-0588477c904e",
+      "prompt_sha256": "6a73fef066acb498ed14ec01595bf51a374b9302dbe7da3a62d7008ac5a6a411",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a061",
+      "arena_row_id": "95d347e8-55a0-410e-9609-554612b6ec09",
+      "prompt_sha256": "6b94f14f418439b7d871ba29e9230062b7eba4248f89a420d1524bf65a64b720",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a062",
+      "arena_row_id": "314dd88d-ea9c-435c-99d6-e0c642e09b7f",
+      "prompt_sha256": "6f69b422f8ab25715e19f44949ef7e544c43c3ca0da895e28aeed91c87280f9d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a063",
+      "arena_row_id": "4bd842b0-f06c-48fa-809f-68c0b8229224",
+      "prompt_sha256": "70bcbded0e433b6705df7d2e32a1b70fad7dd1e231ebb06d5f2fe242c8fd14d1",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a064",
+      "arena_row_id": "381f8891-9bda-454d-ae42-133f3317ad45",
+      "prompt_sha256": "7118846233495d90747e57451d217d7a83ef2091c535e1b77718532e756fb038",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a065",
+      "arena_row_id": "2ad99e49-69d8-469a-915e-95ee8ef24a53",
+      "prompt_sha256": "71b03a07498be8a4ee2e628f500e6ffe3f229b8a442c8b87166a1da0aaed071c",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a066",
+      "arena_row_id": "43b1aea7-17ed-4367-b774-28b04df5fbb0",
+      "prompt_sha256": "7213fb9d6ae8b3152899558dde26f9ebe397f8a43db8eb3df566a18fc8b08214",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a067",
+      "arena_row_id": "b8d52218-53eb-4bec-8d11-71bcac23b397",
+      "prompt_sha256": "734c7e4493d3ca738c18bb6c5630316275023011181bf65eddfcb6357acc889f",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a068",
+      "arena_row_id": "fa7e9f6a-976e-4e5e-af73-0a5cd309626c",
+      "prompt_sha256": "74100f1c81e19878ccdc1c30dfd3e9d8f20370cfb53462426da42f93944875d9",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a069",
+      "arena_row_id": "c702a193-acc1-4dea-99ec-ac8313f08af3",
+      "prompt_sha256": "751159e30ad4defb447e952d724e809020051ebc36c8e06398c70928859ca880",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a070",
+      "arena_row_id": "9f7aade8-216f-452a-97f2-d4fa0bd98e60",
+      "prompt_sha256": "763852efe0432549ef961421da5fd3a7f9f0f7eb37818056eef85aba1b7cac6f",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a071",
+      "arena_row_id": "8b4b0ad1-de75-4824-affc-cbbf9ef8b7c4",
+      "prompt_sha256": "77667ef52cd8446667a914eff32f8de7fc8c325eb64f7818a6a5f3c170a61d04",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a072",
+      "arena_row_id": "1290585c-5c7c-4a98-bc7a-3854b2c8ffde",
+      "prompt_sha256": "7a7fc8040fc5c8c4a03b23d0896bc6db4d9935cd0f185d6072c01783e6f9f54f",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a073",
+      "arena_row_id": "904ffc95-592b-4236-9111-89ea6bb644e2",
+      "prompt_sha256": "7e1a3018bf84df3cfc3608d241e998133e4c504accb632f3e3d5d13509347145",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a074",
+      "arena_row_id": "85bed02e-e8b8-4602-be89-0903f0087a46",
+      "prompt_sha256": "7e804df8699467d7cdad33cdd0e2a339011947609958b916d83030779ba96797",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a075",
+      "arena_row_id": "914fc20c-ba2e-4e70-abad-32e6cd3ca6b5",
+      "prompt_sha256": "7f387089bba4a188da82bd4941cb2c0c36ed00cabd14c35faacc9b254dca41e8",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a076",
+      "arena_row_id": "4b557418-c1a0-471a-bff2-44a4030f9e22",
+      "prompt_sha256": "824a478255581c991cfeaef5b2aff6d349020031cd8cefcba8713830710517d1",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a077",
+      "arena_row_id": "5558ff48-f7a8-4a80-ae50-54e4c8239e60",
+      "prompt_sha256": "8295f49094b51d52919b68decabd64948abf374e426e28e337a17ed490fdae68",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a078",
+      "arena_row_id": "c236f4aa-26b3-41a5-8522-9fd2fbd73242",
+      "prompt_sha256": "8dc832b9f6adf967d28502e89e9a1c4a3bd4bc69a24c09533bd74a65ce856bca",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a079",
+      "arena_row_id": "edf39440-30d5-4e30-acad-f8de5fa38d9a",
+      "prompt_sha256": "8e12cc872296320711574b2ebb22593237e3e6d1222fe65ddc6e23f022be6b56",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a080",
+      "arena_row_id": "84e502fe-f47b-4ed2-b11f-095d1d9fbbd1",
+      "prompt_sha256": "8e6a73e17d1f1fed6ef267c2fb3cad612a3851a03a3ae3ccbf6cc5c303e61c91",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a081",
+      "arena_row_id": "15150116-4cda-46f0-bdaa-3c8caa6da3b3",
+      "prompt_sha256": "8ecd4462d3af241896ea3bb2b2027ed98daa6fcc013cc71e320103781d705b85",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a082",
+      "arena_row_id": "8df9c97e-7d67-44ac-a80d-6c35df131c41",
+      "prompt_sha256": "9188129765f89ebbe93be112bce173ed868fbdcd6f0a91915d207e50399f8a63",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a083",
+      "arena_row_id": "595edbd2-ca97-4493-9bf3-cac25dc86277",
+      "prompt_sha256": "92fdfecf3cbc2481a928a62f61b801da81ef62ec587ed048644ef5edbc555cd8",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a084",
+      "arena_row_id": "823db405-963d-4cf3-9724-16f482f95ee5",
+      "prompt_sha256": "93818470aa26d26397e2b6df3dc0ca548c423a838c17da9f9dd56879f137eeb9",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a085",
+      "arena_row_id": "284ed5c6-b3fb-4008-991a-91baf7f91ac2",
+      "prompt_sha256": "9743e422439559885743b1b4dacc2c455e2327bcb30de35a9eec14c595cf484e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a086",
+      "arena_row_id": "123f42ca-54a7-4dfb-96df-6313a6b0c044",
+      "prompt_sha256": "981a0eb85c2979769c91fa51854ae2bf189ed735ea6da0386cad4c108691327d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a087",
+      "arena_row_id": "b387cc58-701e-4c7e-8536-4e1d1e8f30aa",
+      "prompt_sha256": "988fb79e36638e0d0b9dcfe8479928c06bdf19a2b7fbcc63bd426a0d038b588d",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a088",
+      "arena_row_id": "5928c4bc-83ae-418a-a967-cf6af0ca757b",
+      "prompt_sha256": "9ebf8769ac69115601da31281ae04a860e8365ef67fcf0e7cab4dfbd9d927f81",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a089",
+      "arena_row_id": "58c37dad-f7a5-4706-bbe1-13e02a9d491c",
+      "prompt_sha256": "9f98a2358de99660b1aca4f1cf08ee78beedc049c0c4685367c2dc274f42f424",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a090",
+      "arena_row_id": "f8ace6fc-3d16-4a68-bb5f-dd2317fca1cb",
+      "prompt_sha256": "a1c8c0f64ad2ca9aa041b49ab86c04c337c6718e0a7b216ecbe29f83dd879056",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a091",
+      "arena_row_id": "da51fcee-d60b-4886-a617-a4471140b3c0",
+      "prompt_sha256": "a370660d5864b18db5a646dd5bd7b55fb65e04fcc389cf391dac82b31f2b936f",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a092",
+      "arena_row_id": "54d8f583-23fd-4e80-8978-da5ce2d99377",
+      "prompt_sha256": "a3e67d589da35e0b3f03267e63695cf137a08a5b5ef883c7079f0a7f09d04605",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a093",
+      "arena_row_id": "229fcc63-43e4-4da6-aa0e-615702acb5fd",
+      "prompt_sha256": "a7d74d462a1610932ff8fb83d930e27b048d4f6459f697bd7ee0b7dc3942ff0e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a094",
+      "arena_row_id": "d53b4a01-e0ff-4004-9b16-cbca366991e5",
+      "prompt_sha256": "a82393fabd90fe54f0b20bee3da708f48d967eeac534fbf168f08374322e4b82",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a095",
+      "arena_row_id": "5d360af9-43c1-422a-83a4-58408a2c39d9",
+      "prompt_sha256": "a85b76c031fbae896184ae498118bd5edb40fa3486c91e0ef43a08ed6b534893",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a096",
+      "arena_row_id": "baaac7e1-b5ec-46a6-ac14-9b76d097bfe0",
+      "prompt_sha256": "a9bda2149c458490ff29c004a156d0160cdb3e74b0ca5b70b20ffc8aea1c766e",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a097",
+      "arena_row_id": "34af2e9a-d1e4-4e2f-95e6-ca8ca129ccb1",
+      "prompt_sha256": "b17b22525e59db28d3849b354ff9c1a4468c45398627c178aa4c38ed6d97775b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a098",
+      "arena_row_id": "50fb2a2e-f071-4e98-a165-7e49920bc252",
+      "prompt_sha256": "b37325658cdd7fe7e31249d21a211f202099dc8b2aab990ac886d374738c9d39",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a099",
+      "arena_row_id": "7520ea52-1693-4d2f-bcad-c2f72cbdff00",
+      "prompt_sha256": "b8858e146f5ca6ac3dcdd6668213dddf24b56633a5574acf5ec04c85452a352b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a100",
+      "arena_row_id": "5e0a720a-0bec-4a6f-a416-98e3f47032a7",
+      "prompt_sha256": "ba7588f56af70d2fdc44b76e695d61d9cc657fe820de933743a8f5c32dfe7e41",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a101",
+      "arena_row_id": "39355023-ddba-4ddd-bd3b-015eb19d5c72",
+      "prompt_sha256": "bdb618d28a0b876b67eb4e137d3141e749c4f1030149c1be3e5570abf71251e9",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a102",
+      "arena_row_id": "72257b85-fb0e-4d4d-bdb5-d550db8a3ed8",
+      "prompt_sha256": "bdb6381d74bdbe13008c13e25af10aedf0efa2e31893517c8eb1dcdb42472086",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a103",
+      "arena_row_id": "a828e90e-c3a5-432d-9681-b0c5c707f9d3",
+      "prompt_sha256": "bfd01872f0f9029fa7afd0bd90aeade2bf3d122754a9090948d96ba1ce520b7a",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a104",
+      "arena_row_id": "64400d60-17ef-4ac8-97d1-d9cc009ba557",
+      "prompt_sha256": "c66af34d9b6ddfbb279525f9da2463dca7f2a525bc72803439e6a9872abf457a",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a105",
+      "arena_row_id": "060b19fc-6d6a-469b-8585-bce9b6ee8b5a",
+      "prompt_sha256": "c6a796fe5bd6ab112d52897b3b5c6f2ae3340b569d5a7cae1f236aff4d9c0f8a",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a106",
+      "arena_row_id": "45773571-4257-474f-afd7-fd343bac9ca8",
+      "prompt_sha256": "c80d98e34d8e686309dcf84bacdc1912d3fbc48ad02dea79b687a081001bddcd",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a107",
+      "arena_row_id": "676278b5-abb5-4036-8331-dc91fca1b43f",
+      "prompt_sha256": "cd80d13bce15fd1f2720de067e98ea041b4d4b69feb870163b80c80ff834c954",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a108",
+      "arena_row_id": "25061448-0048-499e-bb5a-1766a5c74d11",
+      "prompt_sha256": "d460e56189549faee475063a7a8b6fb6fae2ca884d9dbf27fc1a60e67aebd4e1",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a109",
+      "arena_row_id": "5e7f6be4-48d1-4367-b3bf-0a79e6ce4d99",
+      "prompt_sha256": "d77810e776a6539c20d64432150134f1fc51d2be6c3c50c487039ffd2503566b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a110",
+      "arena_row_id": "ddcae7fa-ae39-4439-816b-335c5c99e261",
+      "prompt_sha256": "df70d4a26ffc5cc7dfe54e401692280925034196dbd3e2d1eb011a1048f80922",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a111",
+      "arena_row_id": "6b585e0b-061d-49ab-84b8-4c9393c04f55",
+      "prompt_sha256": "e0b7a14e5dc10325a13609f9bd6058194e0a22ad79816e8e2ed3b06eb135ddfd",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a112",
+      "arena_row_id": "276be858-f5dc-4d34-99bd-a3e9a05f233e",
+      "prompt_sha256": "e21ff5962b490c2e67bb48f6ddd5c47ca4dcd13d1b706b16c9e46054882509d7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a113",
+      "arena_row_id": "12aec7af-5bc4-44b2-a2b6-0d99d2efc88c",
+      "prompt_sha256": "e3099692fcc287fd580dd4dab841579981c5e5a7df22b6e4a9de1415ea9fda46",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a114",
+      "arena_row_id": "25ddad71-b9af-4969-a8b8-3dc12b8f286a",
+      "prompt_sha256": "e32ca70dc379585b0592a477f059f9440269810f370a9f9481c714b554d0c2a6",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a115",
+      "arena_row_id": "84450d2d-74e6-407f-b4f0-9d06984efc74",
+      "prompt_sha256": "e6a82d7fee9203e7434f56bb8c25ca42260d9a6662f48a6ba43894bf67c87b53",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a116",
+      "arena_row_id": "05f2db57-c229-4592-9d76-94b1afaaa33b",
+      "prompt_sha256": "e71f7bfe0fe5711ef2ac114aec2b8d97617141470b6aa510cf65154155940de8",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a117",
+      "arena_row_id": "a95f2f08-36fb-401b-a848-8220811070d4",
+      "prompt_sha256": "e9948af46134d1d1ef5ef2f8b8945bb7cf115f5f70a21730e54d1cc83e054ead",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a118",
+      "arena_row_id": "491dba18-f336-4240-a94f-d295b81c4bc2",
+      "prompt_sha256": "ea66ac3db99002768fb77856d342deed1bc040a4c756c4bbc20492d4fd9af371",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a119",
+      "arena_row_id": "5829500d-c993-4351-ae5d-097c1b386801",
+      "prompt_sha256": "ebbba213d04933abefd813d0703c6b0a8b223caa1d8e7ba5439f76cab3606db7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a120",
+      "arena_row_id": "1e97547c-c6f1-4fad-be0b-e2d6cdf18fb9",
+      "prompt_sha256": "ed2134b2193754d170a3dc589ffe8a092118ba055413b478cceb06b14ed92100",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a121",
+      "arena_row_id": "6ffca34b-e15c-472e-a3e2-a942cb1b3a03",
+      "prompt_sha256": "eff0e67e0cdb6acb7f7cb803a289c9fa9db5e002fc5402e5fb2a152ca3368f65",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a122",
+      "arena_row_id": "3c3a838b-4c0f-4bb3-8e18-1d51e252a515",
+      "prompt_sha256": "f1d06324d35da219fef43522f95c06b081519f69c0025bb218334b231d9a5193",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a123",
+      "arena_row_id": "4c7cc56f-3fa1-4504-9876-357573ec5e3b",
+      "prompt_sha256": "f284a2e2c822e47d188ce534aa3c9455778f71c162e5290756e6f340bf8177a4",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a124",
+      "arena_row_id": "5a5efce7-fbd7-443b-b365-dd20ba8ab220",
+      "prompt_sha256": "f747195982ecf33616e1c6ac63d9c87d746428a7f86476326025b267800b4154",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a125",
+      "arena_row_id": "0b126f8a-c9b0-4a86-833d-011da354a778",
+      "prompt_sha256": "f797dfefa2b4ce812db17ab655fac1ca9185dc5f65b3d709a2cb0e05c77a5a6c",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a126",
+      "arena_row_id": "ebfc3ce1-6c56-46fc-bd19-32ad69fc9125",
+      "prompt_sha256": "f8620d33dbe29dcf3a163c889d15dbf770bb75065c8c14ef93c8a2e38e619580",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a127",
+      "arena_row_id": "15a3b8cd-70e8-4af1-84c4-fe54ae1f4675",
+      "prompt_sha256": "f8b2dc9cabd4e25cba97c8640cfec6273df1ddd8dab409d67867bc12c63270a7",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a128",
+      "arena_row_id": "4c54e715-3449-4646-898e-9e64050c3f6a",
+      "prompt_sha256": "fa6734982880bd05f9c7051237c62e655bc466c11b5d6995a297c7fdffbfb7aa",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a129",
+      "arena_row_id": "b3894b2d-8835-4ed5-99e2-54dac09a1f92",
+      "prompt_sha256": "ff2894b92b2107af74f43ed7d51f521f3a83fe1a1728dfe4849d5aefd81a5664",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a130",
+      "arena_row_id": "d4cd3cfd-1192-4c92-abcc-379ebdee0e40",
+      "prompt_sha256": "ff8015595f6fb16e23aefe1566a352db9e31972b0db063b9fe078c970134f57b",
+      "o3_family_observed": true
+    },
+    {
+      "prompt_id": "a131",
+      "arena_row_id": "b04d283f-23d0-48cd-bc48-b30175ae7c34",
+      "prompt_sha256": "0fbc82e4b77b3450b49631733b84570921818a2feabc0303126d717563945b14",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a132",
+      "arena_row_id": "468ec30b-aeab-40c5-804f-5815c58cd8b4",
+      "prompt_sha256": "884d6dd5f65852202d0503b6d6e437d2ddad386f7d2755308481f9a3bd9ec68f",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a133",
+      "arena_row_id": "97539e15-4f68-4504-a908-1cb5708956bb",
+      "prompt_sha256": "ad6a51956cba37de243ad32a2184766f91abd42839bd89712d73df47ff4eebb7",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a134",
+      "arena_row_id": "ef2ecd0d-5377-4d4d-a653-9c9d4a7442c8",
+      "prompt_sha256": "0c65d3cf0cebf061b1e3a7a074bdebaa61ee57dcd43e62ce41045bd4f2074b83",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a135",
+      "arena_row_id": "004439a9-2db3-4b06-aeec-d58445616ef1",
+      "prompt_sha256": "43eaf7b31d755ac6507c258b473af48f6c692526d8562d528f3a4f379286b5bd",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a136",
+      "arena_row_id": "ba76f560-d7e1-49cc-97b0-fe05d418d36e",
+      "prompt_sha256": "b74905dec18ac130a8dc987ca0ea10840e78c9cc95d35bd2588c66ee15d62c17",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a137",
+      "arena_row_id": "9d5a16f4-610c-4989-9c6e-88a6dade365c",
+      "prompt_sha256": "0b9cee5164402785a8d1da7f6ada27ae852997cf503318f67a820183999c4585",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a138",
+      "arena_row_id": "5394f177-c317-40a8-baf3-f4def1913c7b",
+      "prompt_sha256": "3386d9c9812e09aff50e067865df4c807f32aa29faa94c6aedbd000729ab8dd0",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a139",
+      "arena_row_id": "aca6609b-2dbc-4f51-9687-055a10ce5647",
+      "prompt_sha256": "d78a1c387e068b8589089f24432fec912ee4fc35989b70d5391cd18cabcb472a",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a140",
+      "arena_row_id": "96f1b342-5eb6-476f-8dd0-f0ce328b4978",
+      "prompt_sha256": "82cf3c9eebe1f4ad391d576eb253e3543dae6d496b553699dacef29fc6fc1a42",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a141",
+      "arena_row_id": "5f70a2a1-fe1d-418f-8a67-9832f2458d86",
+      "prompt_sha256": "3a50b663a6b11e4fd283fdc1d1c92989aefb156629be9ebb7c46ba8bdbeb361c",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a142",
+      "arena_row_id": "7f45d2e5-dca2-4155-969a-44f85ff2e820",
+      "prompt_sha256": "7cb1947cde3aa42b9252c6cf29f16e9d96ffc42410ff899e3c73e03e543162ff",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a143",
+      "arena_row_id": "314c8659-98fe-47b4-afa3-80a5340d0161",
+      "prompt_sha256": "db56a5645f7ee06f0fd9b87042ff44e6f0d804b8c97abaf0709703674f859fed",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a144",
+      "arena_row_id": "cd52d4f7-e9f0-4793-bf15-2ea4889ad7de",
+      "prompt_sha256": "6e09050306788a46682ac0b27cb9fc74bf851f13d3343bc4a52c0fc01485c436",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a145",
+      "arena_row_id": "586893ed-70a9-49bc-9ecb-2df9cac82630",
+      "prompt_sha256": "f3fd55ccc2d44b3cfb07bba25982b893c46fdd377638d4eac332bb2b4a50e2ca",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a146",
+      "arena_row_id": "7179ab8e-60aa-4436-89c3-e8f30752dcbc",
+      "prompt_sha256": "cf281178c4819834fb8dbc25ae78e3d6e60341b480ccc0054aabbe518355b21e",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a147",
+      "arena_row_id": "a3bfab47-5f27-4f70-bc9a-82cd17bc3a00",
+      "prompt_sha256": "4ccfdce6db9443e8189ecdf7ef503beffe0b72d26e6ec83f6fb6f8ee245c5a92",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a148",
+      "arena_row_id": "6cdba42c-b2af-4435-939a-fbf9eb8c4ad7",
+      "prompt_sha256": "74043d06fc8755c22b43e0be6149cfecb6a1b2dd0851c69333b77221ffac341c",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a149",
+      "arena_row_id": "73c10e42-28a5-4d07-b1b4-79fe3ba36971",
+      "prompt_sha256": "09f8c1ee4855e7bf3e195ee192600d9c2ea563c8fd938d11aba3209594cf8d6d",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a150",
+      "arena_row_id": "9e02a062-2fd1-4aec-b92c-6ce92a06642f",
+      "prompt_sha256": "b9fe64877241bce83d5894523d47a9d74327b1013ef698c086ebbbf11271889e",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a151",
+      "arena_row_id": "34db7c09-e4a9-489f-b7e0-c8df11ecf4d7",
+      "prompt_sha256": "320ff3c67e5ffae3a69c64c10d57784ec9e0c033aa1f9788bd0ed4c945200791",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a152",
+      "arena_row_id": "7ffd5a15-acc9-446f-bb6b-608582af021e",
+      "prompt_sha256": "ae565bfb5d0ecf4d7d1067cfe5076d5e985cfe1b584abbad7ed9cd8cde6ea0ac",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a153",
+      "arena_row_id": "7fa39901-3089-43d2-a7e2-5968c2aecb06",
+      "prompt_sha256": "32821a17120a00427c587001c342c282d3e77fb091887bc1f807238c0f923eb1",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a154",
+      "arena_row_id": "bd7937d2-00c6-4f14-8e34-f001f1f7c8ce",
+      "prompt_sha256": "95046e7c03e245506ae23243ebc253673255f67bbfb34eb77277606e9b266fd0",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a155",
+      "arena_row_id": "9074d9af-8cd5-4d1e-8a25-fd6b5665015b",
+      "prompt_sha256": "06013de8b49055d5edb948d81aed517743f03baf64d824f9a26c946f3701f295",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a156",
+      "arena_row_id": "227be1bf-8531-4d3f-81a7-034303750470",
+      "prompt_sha256": "f76478effeb4eb0ee9f1b39221e98b2eaf45d28533346b97af3b2de3914215cd",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a157",
+      "arena_row_id": "4d7b1d50-81c7-4658-907c-994988e07032",
+      "prompt_sha256": "0fdb517f8bd5c1c5e63fd1ac312b9c860919edfb2fc0e8f82ca1a58d4f18a9e0",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a158",
+      "arena_row_id": "ba7aa9fc-b0c2-4643-96f7-bff38b837612",
+      "prompt_sha256": "03bb178afae46795e85d3ed70d7ae8e41cae4d0a171f07411318dd7cd8aa39ef",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a159",
+      "arena_row_id": "85524eb6-57a3-4aac-9465-14d724c988d7",
+      "prompt_sha256": "af02d7189652c553e35c0283cf4aac27a0ccb05aeb355166e6f6d77cdcce5ddd",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a160",
+      "arena_row_id": "7a5d7403-cbc2-46cf-bc9f-4a3dfc4738b5",
+      "prompt_sha256": "6260523aab7a2984f3b39042b1a396184429fabef501dbb2d772e279c1373354",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a161",
+      "arena_row_id": "04c46d01-8782-45fd-a9a4-bf0e5d5cfcea",
+      "prompt_sha256": "f4cddd2f7e6c1f3b86df5f47b289d34455570847ce541fb16183daeed7788e0c",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a162",
+      "arena_row_id": "f65fb9cf-4f56-46df-90e2-cc9225e79be8",
+      "prompt_sha256": "f302164d339900adad4812663472e2766f298516b387964b6544535872f09372",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a163",
+      "arena_row_id": "74bd710e-58f1-4b3b-ad39-bf6ab109f4a5",
+      "prompt_sha256": "cacf4f53f22c454527fdb8855d705f5dce5f546a5ee54e32b1409219b0aed9cd",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a164",
+      "arena_row_id": "93680285-7607-4df4-bcda-d4ee85828a55",
+      "prompt_sha256": "b1d64820f8cc6a67d02af11ba8647839e0b245ef9df0933700e450f93060d5f4",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a165",
+      "arena_row_id": "510fb31d-8f29-4922-bdac-f5a6e941d215",
+      "prompt_sha256": "114e707a7c642e40c98324af2a73f5e4b4b9a27d921f6a43beae583c7b43c207",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a166",
+      "arena_row_id": "75ff47f9-f516-4ca8-8353-f42833463ba7",
+      "prompt_sha256": "e3dd6ede866dfeb6e2d7a8cc92494743c2469570cf9efc1694a4fd0e7bd2431d",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a167",
+      "arena_row_id": "bd861b3b-d058-4ab2-9ec4-aed0c44090f5",
+      "prompt_sha256": "ece93ef8f8a05093c0a5515a9ac38ea878c63d14bf34274048fda587d1c5143a",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a168",
+      "arena_row_id": "668787ca-c21c-4ea8-b450-84c52783d47c",
+      "prompt_sha256": "d5733d93f79adf0e19248b221aa0d6f05a1c56d5014cfc3459be405047b46db6",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a169",
+      "arena_row_id": "f393ec31-3278-4218-8d96-e042074b2575",
+      "prompt_sha256": "c3428124743006d3b9134d8803ff9ca6de9c9eac1f1053c84d4422f3ad808339",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a170",
+      "arena_row_id": "c0f6e234-65b2-4be3-9223-c112a8a23445",
+      "prompt_sha256": "f7325ecfa733f8c0412626676733191bddbb6fff097a3aa0988d562abf4ab8d0",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a171",
+      "arena_row_id": "a2c0d7b3-22f8-4c0c-a618-f5a649ba9b2f",
+      "prompt_sha256": "b54ecc6a7475339cdbc3a0bbad8dafe279daaa32cc926df518c84aaa9937729d",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a172",
+      "arena_row_id": "6d2860dc-a0c3-43ac-b6fe-fb2b577979c3",
+      "prompt_sha256": "908e5abc6c99954e18448ac0571ff45c6cf3d7aef52e912cd332d65fe19ce60e",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a173",
+      "arena_row_id": "6b08bdb1-2368-4d7e-83fe-2d7689a62d7e",
+      "prompt_sha256": "adc9a9ac990d792df7ebf57d87ea6d594e187fae7575e7865a798c6e5ef5ee05",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a174",
+      "arena_row_id": "27e97178-89b9-4b1a-8144-0e1dd9188dd0",
+      "prompt_sha256": "0b50d979122c8a04a04f910df8c5ef21edf548869bbbe46c0af2ac1043fa7525",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a175",
+      "arena_row_id": "cdba88df-e4f8-479e-94af-be89b11cba35",
+      "prompt_sha256": "95f7fa9aa76dd5b3403c7a671db9add4ccfd51d41337a1727ca7694d79c84007",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a176",
+      "arena_row_id": "0257bc61-f4ef-4293-b771-05bd3879176d",
+      "prompt_sha256": "583dcb70df692f767a52f6ee611b3c23fe231fd0f0b0e68282552148187e436f",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a177",
+      "arena_row_id": "ea896913-099e-47ba-9545-5231505cd966",
+      "prompt_sha256": "42d3f3900f27443807981b8c06e02d7e261f9df36f3c185fdb19a4fd9e2eb78b",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a178",
+      "arena_row_id": "13ec2b1b-d11c-4746-9ff1-3c4e133b9223",
+      "prompt_sha256": "6fd0bf8e30f7d8e0684aede6a288156080cf74d3e042c236213b3d28bb8a57d7",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a179",
+      "arena_row_id": "0221e074-64b2-41bd-adff-7ce824cf67ca",
+      "prompt_sha256": "e131b17fbd818cbdde0e29ca35c2a7f146f2c0e3f4f3c157e1e9eba02caf02a3",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a180",
+      "arena_row_id": "a9f598df-87e2-4c3c-8f2e-78e08186ff88",
+      "prompt_sha256": "92decc2feb98c5252a50b1d3a60281113a219c45f047a0811e84fa09961e215f",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a181",
+      "arena_row_id": "c8824f34-26a9-4615-833a-931de153c51f",
+      "prompt_sha256": "1aada7b6a81d6e758b6f791c0d49febcd42c2ce973c93b9643a12547f6dbc502",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a182",
+      "arena_row_id": "871e26ef-4d41-4182-bf34-37c171d8fd4b",
+      "prompt_sha256": "e04c40e889f0040e282eec3d3688b0f8203542ba390d87b7dd14b433c5646094",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a183",
+      "arena_row_id": "001088a3-d256-42c4-b6fe-44362327a6dd",
+      "prompt_sha256": "60deb750767aa2d4055b32cc6fc14b6c13ddeab27a7e9cf79afcee73640f3d9d",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a184",
+      "arena_row_id": "3a8e2dbf-19df-4be5-8c2f-a84882ddf325",
+      "prompt_sha256": "bd9dcd04148f190410ee50556486835b26b49c6201a144d17e0408cadc721e72",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a185",
+      "arena_row_id": "f4bff2ac-609d-4cde-a4b5-71d36f173b8e",
+      "prompt_sha256": "ea7f9fcd1484555c4f385a762d88e01d2f57c2119d8606ee77e23bcc8d175b12",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a186",
+      "arena_row_id": "02e1d393-31a5-4b25-8dee-f7b8fc49b40f",
+      "prompt_sha256": "2fb60127380fedb1cad3a4a3e845db301e3fca40cd046b6d6270bf674a10b199",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a187",
+      "arena_row_id": "c58db13a-a38d-4b47-a4dc-58d757fdba7d",
+      "prompt_sha256": "9ef0527ac038dc82f49a6a8c63953fcd0b564362909582c899d7d89fb4165d56",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a188",
+      "arena_row_id": "f6558608-3fd4-4635-b7e4-66210ddc0b7d",
+      "prompt_sha256": "0f61c9b841c1648f3c066da6bec16afd4a9d433ee1f2b79943aa039ce51b5133",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a189",
+      "arena_row_id": "9993aff6-a168-4a79-bc8d-54d315620dca",
+      "prompt_sha256": "437dd627da9bd7984f1b1b101aa101271db63daeeee0c917d3634ec97bf6849e",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a190",
+      "arena_row_id": "4af25b72-3fa9-4a85-b321-6d5ecff6a23c",
+      "prompt_sha256": "b96a4260452eeb860450682934d7025c6e9d52bf5422d7e50f1dfdc01a3bdb79",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a191",
+      "arena_row_id": "3b3c9912-cde3-4584-8599-f51733ac6318",
+      "prompt_sha256": "7ee7dcbd9ee2071518871419588fdcd1202e1c3eb586a24e1e916576801faddf",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a192",
+      "arena_row_id": "d658bd0c-6f27-4e78-8208-39d826f2e03c",
+      "prompt_sha256": "87d5311c546c7788e26d09ae73d5e11bc189fabf646956b5b8baabeb99af3afb",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a193",
+      "arena_row_id": "d985e5f1-386f-499b-a8ee-4bcf8faaa9df",
+      "prompt_sha256": "93333063a92502553f84b1cd3948dd09044e172cf656eacb7088a4ffe377c8c2",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a194",
+      "arena_row_id": "ec5b5566-8972-48db-a782-75bdb5e98437",
+      "prompt_sha256": "b74d5268bbda37b7afb4ed4a6494c91578dbe831bf4f741bad8d73ca28981375",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a195",
+      "arena_row_id": "c1ba5f9a-5964-4fbe-b1b1-bb1d4f42e19d",
+      "prompt_sha256": "d71742caf0a120dee0e1903a6c7bfda99ac7a7c18bcd50d681997e45dcf33350",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a196",
+      "arena_row_id": "c4ff2fe1-97c2-4d4f-b4a8-00d20f54dea2",
+      "prompt_sha256": "ade359f6b100fbfa8a505ddab382712fb983bfdd9a226b2fd726e3c69ee7493b",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a197",
+      "arena_row_id": "17c0bb59-3d36-4d15-9f57-b0c4103b4e03",
+      "prompt_sha256": "e82171adfec75378a1d97294573663b1d11c2d26b4cdbb3f6086cf820d15e942",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a198",
+      "arena_row_id": "fdded66f-ae47-4255-9cc1-3bc93a1117f4",
+      "prompt_sha256": "ac19ed854ce1ad7e867f0aa2f419fbfd563b91fc5e6be69a98e9c83ba39009a9",
+      "o3_family_observed": false
+    },
+    {
+      "prompt_id": "a199",
+      "arena_row_id": "8ffc4ae6-8725-4cf9-9b51-dc3b7c15ea7a",
+      "prompt_sha256": "8a791c3e50299a5b0463c86b8232a3fa2646649e9efcea4380ee16e53b710c7e",
+      "o3_family_observed": false
+    }
+  ],
+  "replication_prompts_150": [
+    {
+      "prompt_id": "n000",
+      "arena_row_id": "8f547507-9f56-42d6-9c59-f807bbbf32c6",
+      "prompt_sha256": "97121bd1fb0c035d4207ef6ccaf9147c6cf3c2cf829b39e7a99bde99c342a3a9",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n001",
+      "arena_row_id": "2408c525-57cd-4098-ba81-05b4cca1c640",
+      "prompt_sha256": "24a65f7b342d5df751876f457c833bb99025d964864917cd392b53fdc9b3e2e8",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n002",
+      "arena_row_id": "bd25038d-43e3-4739-b83d-3b31f75d8e65",
+      "prompt_sha256": "9e00803d81c17ecb5bcaa673fc5701b095f7930c8b20662ac9c756daec199c70",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n003",
+      "arena_row_id": "2f69069e-fde6-4e72-aa76-820e79a94be3",
+      "prompt_sha256": "0894748a58228a605f5b3f758ffecb420ebc4c90f8a9f81def12b9950ada1456",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n004",
+      "arena_row_id": "940f968e-3eb9-4b18-9fff-b96593f96487",
+      "prompt_sha256": "7cc3584f3cc9b032f566063c7adeed794b6366eb5d284dd9fc455e7122da84ab",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n005",
+      "arena_row_id": "a40379c3-2bdc-4b13-b054-12d0e5b05ac2",
+      "prompt_sha256": "f11e57fe0c701c07ae76c96c40f9959a02af322b7220250e92b5eea9df5a940a",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n006",
+      "arena_row_id": "81583fae-07a9-4f4f-b3d5-4a9f937136dd",
+      "prompt_sha256": "9ab5569e57638c5293ca641746a645f053d31b54c6007972d39e082d0593e147",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n007",
+      "arena_row_id": "624949ce-e803-4fc6-af5c-25df8666aa5b",
+      "prompt_sha256": "3c6888a5fdb0a9a988487921111211bbe33643c09256f95c2a1e3f30b7786ceb",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n008",
+      "arena_row_id": "7702a443-5969-4d20-90a5-bab6d5aa5e1e",
+      "prompt_sha256": "c4b861c34ba54646a2330fd982a19da8e2725af595b6c474393b7b95d420fc02",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n009",
+      "arena_row_id": "3fc7a30c-d896-48ac-b203-084870796418",
+      "prompt_sha256": "d2b35c4267321c7ea20a185938b92ff052b145d1aa2a074950ce5b1721ce7941",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n010",
+      "arena_row_id": "62707366-e744-44fc-b6b7-d18a5c5b30b3",
+      "prompt_sha256": "29692943936b28c4d890abb585f69d91984bf2edc92e11b0bcbe9728327a17f5",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n011",
+      "arena_row_id": "926fc6d3-c172-44bc-b782-d12479626bbe",
+      "prompt_sha256": "2e391d23a99c8586b08e027ea5fefb738188ddb91f04a621954b93062d666762",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n012",
+      "arena_row_id": "fa7eba71-7986-44a8-8bce-e0c57ddfbc77",
+      "prompt_sha256": "fcbbbff56820fe4fd87b8e93db27ec6b9c49d9d2d39e7aa21df71a38aa20fb3f",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n013",
+      "arena_row_id": "4cf82808-ab86-40f0-9e35-a39dd2a07c05",
+      "prompt_sha256": "d881a0946f98146f74ee19bf4a389f5caede32934cc89c93ed2bc4c312523c35",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n014",
+      "arena_row_id": "55a1fe59-16c5-4967-b9ef-c667ac086fc3",
+      "prompt_sha256": "020de66e9e234fce277b1d80a5f623b8c74f958023f30f73812bb80acbb5006a",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n015",
+      "arena_row_id": "e5aea4c7-4d97-48f8-8e2b-6ec69f60e9df",
+      "prompt_sha256": "c6c1dc08ba586079187f9f6a18803b17df2de139a04c352fe361447d2d89dcb0",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n016",
+      "arena_row_id": "aba3aba9-db38-464b-a8cd-f52538f5a3a9",
+      "prompt_sha256": "6156693391cdd13999060aaa026798d85ca0a44dff2cc165ad671f073f42ad12",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n017",
+      "arena_row_id": "0786c120-84f3-4b27-b529-00301d4e1313",
+      "prompt_sha256": "62dfd2c0d9f5042a2bac6048666ebd2beb2172e7b62ecdf038a8cc044e34eca7",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n018",
+      "arena_row_id": "d5cbca40-135b-4123-949a-3c4521e36914",
+      "prompt_sha256": "988950ce6864066a13aa6ca2be71fe7fce2b9adca87c97a63ade69ca89dbbf48",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n019",
+      "arena_row_id": "35897245-ccd8-4591-8588-fd5963558779",
+      "prompt_sha256": "4c22f3870c6640ecdf036dd505f1baab140e35ea105035f756c83ae8740c3374",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n020",
+      "arena_row_id": "218c65b9-b9e8-456f-9998-631df8ec41d4",
+      "prompt_sha256": "71c076d8b0fffadcb7516bb634de520a782ce719fbd4c85cafa1e3b72b1850cb",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n021",
+      "arena_row_id": "6ebe8fef-ded3-4f48-86af-31ec6bea9e39",
+      "prompt_sha256": "060c986bc56b0311a43bc9005401f8b9039b58fc76138aa05678b697d5b640a9",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n022",
+      "arena_row_id": "279ff171-7ef8-4d11-bbbc-a19d3061305d",
+      "prompt_sha256": "c1904435a6c680d78158606a315298035481506c7e1ce93c121d803da216b95e",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n023",
+      "arena_row_id": "ae0d3ba1-b600-4294-bfad-bf993a3c247e",
+      "prompt_sha256": "b168e7575ed6a60acc689cdc8ec26de6eb1b0d890b71122e3081f85bbbe9b042",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n024",
+      "arena_row_id": "5fa616aa-2308-4663-accc-6ae9b6b13c42",
+      "prompt_sha256": "633591e3151e9f3354e7584065f08f957fbada7c64c1293a5a69f5b8aaf7b21d",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n025",
+      "arena_row_id": "c6a86d10-19e9-4c0f-a62e-f11bf0bbb311",
+      "prompt_sha256": "5a618a2dc06dcc7cc55f291f233d0f18255af6eeb43966bd23fb63e04a9fb332",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n026",
+      "arena_row_id": "9d686f2a-f41d-4c70-9c5d-65f81c2612ee",
+      "prompt_sha256": "dfa10f3b89c1436abe41a26746afdefeb2ebd00ae009e00cb9760116ef8e3349",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n027",
+      "arena_row_id": "f7e5c5c2-3a24-4cc7-9e27-e131782c790f",
+      "prompt_sha256": "1ccf5250f63b1a01517a781983165642ef2cc70d6d83cca76124542618502114",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n028",
+      "arena_row_id": "c8646594-4e34-48f6-b12b-50b693741243",
+      "prompt_sha256": "3b9e643de1bb819c1161ab24a643424b29658aa2d4a91575e3b77ae7a5a85b9b",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n029",
+      "arena_row_id": "5e5a8877-4256-44ab-8a76-8926d1924ce5",
+      "prompt_sha256": "4eff4ae6b9505fec85adc5f7fa9880bef71f665e9d197ce81eb08ce305bb7fb5",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n030",
+      "arena_row_id": "01c54ab2-11dd-46e2-9092-b07c7069d49a",
+      "prompt_sha256": "6329f7af1c14baf4ac53a9e03bc0f3aa03a25f2c86aa9c6e2afcb02a818f26eb",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n031",
+      "arena_row_id": "19adc594-7df1-4fdd-b48f-852efffe51c1",
+      "prompt_sha256": "0596e184f09d824f8560fa82b1c6e025de5787cb372e2ed5f93952cef37967fe",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n032",
+      "arena_row_id": "682f183a-0194-4a69-adf2-dba837b99c06",
+      "prompt_sha256": "e71a8671a8f99c26d51cec543e05338212a53eae63ef1279b463d924b7452189",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n033",
+      "arena_row_id": "0a1424a3-27bc-4714-9b45-3e62ec067f41",
+      "prompt_sha256": "511a894e20f31d8110b13cdf1284ca1c62c8824567dfebf9b1d06d4a633582c6",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n034",
+      "arena_row_id": "22e7efa4-8afe-4edb-9887-550c8df8faba",
+      "prompt_sha256": "1ade47a0459dd24eb4ae2e853d44a650929e15f0a9e86706e90514989fd9952b",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n035",
+      "arena_row_id": "096833fa-d15a-4ede-9ac9-8c9e8e68fa7f",
+      "prompt_sha256": "280b8207bd4b9388deae41222bf39a3ba78e6fb4b0f16ef9eefa673e9ae4afff",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n036",
+      "arena_row_id": "874d8d9a-a74c-4c26-86fd-54286de79059",
+      "prompt_sha256": "c3aff34ce47aa758653b7f5d1adcfda5b22719b82887d23f5d1a4cc0817222a0",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n037",
+      "arena_row_id": "b018b0f6-3b98-4f14-a47f-a0928a6e3c0f",
+      "prompt_sha256": "b8afa7c52a4a6066879ec838e28170835f92b2ca29caa47d7df64762e0e443d0",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n038",
+      "arena_row_id": "821e4849-0c6e-4564-b44b-13c587659564",
+      "prompt_sha256": "b5f78cf0346a063de652f1d9df5c12defdac92daa559d22fd47e21da3fece28d",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n039",
+      "arena_row_id": "e1bdf0b3-ca20-4ff9-a3a1-dc4e7e1362b3",
+      "prompt_sha256": "dd40c819de2c65ede72e39db5f2a04c7f40316b52348dc307fef1ebeb816c683",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n040",
+      "arena_row_id": "3ac25e66-fbf3-4b63-a504-c21483280695",
+      "prompt_sha256": "b97c3927fc442ad3d48af8ab6bba2469dfe9b000f01b25b861f9af5bfdbcb039",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n041",
+      "arena_row_id": "85ac659e-74b9-4275-b44c-77f6ecb86b5b",
+      "prompt_sha256": "14784a6e77fcfdf804e4147f204d0d2c5647982fede6171032e24018fbb9bfc3",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n042",
+      "arena_row_id": "64e4fa90-3838-4c5f-91d2-62f346436eff",
+      "prompt_sha256": "b924ac384b675c814a7947c79abe8effac1200f068f1d36ba8a0ad8034da3160",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n043",
+      "arena_row_id": "8a76079b-d41d-45b2-92bc-5aa421f0f105",
+      "prompt_sha256": "2c2a81866849f4dd2407f0fbb4a52676d1e32afa7cfbb26d509a6f99d39933fd",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n044",
+      "arena_row_id": "e8c786b8-2036-402e-9640-1f20ed652157",
+      "prompt_sha256": "ed568552ba259e94be3d4a0cdd4b3c4d14d5159a4b85f480203cbd97d3bcdd75",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n045",
+      "arena_row_id": "72816655-c956-4bd6-95fe-89a82d8f313e",
+      "prompt_sha256": "5ce9acdafe0ea242371462793bbc305f960c8349b4d074c4f6ba28b5816e4e42",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n046",
+      "arena_row_id": "661047b1-210d-4e88-bbc3-b99c0cea9c80",
+      "prompt_sha256": "57988c657765d72fe8a2fe31b2848bb0a35c6a2c1a08636a810a4e2a2862ce75",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n047",
+      "arena_row_id": "9aef9b6b-6bdf-403d-8507-9fbf6c3e5406",
+      "prompt_sha256": "5f8b47958818b53e7e59fa62feff506a137d86352ec9c870beea3c05ac558e4a",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n048",
+      "arena_row_id": "9bfa6ed1-239f-4230-a056-06eba971b7ae",
+      "prompt_sha256": "8a63146c304b329a82169d576c64e0453b459b3f5d2189d491794b20ee74d02e",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n049",
+      "arena_row_id": "44df70ea-d29c-42bb-a42f-cce3e34fc415",
+      "prompt_sha256": "89786ae840eea1a5ea0fb226d4b3c7d08a9ee92bddc49f16842dd14ca48d2926",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n050",
+      "arena_row_id": "1d64bd85-0f11-4f67-a208-892c7126dd65",
+      "prompt_sha256": "01fd6e7ef05be229124f814fea978b929171abe36927d1201fb02849f449e022",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n051",
+      "arena_row_id": "d2e09295-15e7-4a36-818c-cfc771a83e62",
+      "prompt_sha256": "cfc0865df75edc9a589a1329a0b57dce74f6d84f1ad818b15a1fb7abb7c04492",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n052",
+      "arena_row_id": "f465ff78-96e0-4dc1-83b9-d568cdcfc199",
+      "prompt_sha256": "df3b1912176328c08e543dad32f1cf2ea5ebe338b5065fd04220e33a357bc6cd",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n053",
+      "arena_row_id": "7f47962b-aa98-4ccb-bec6-3bd3ed185de0",
+      "prompt_sha256": "7579ffbdadef2b5f95fe35cc55fa830a5f22ecf2e67ef1c9a3100a05d736e8b7",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n054",
+      "arena_row_id": "838be4b2-0277-4160-9be8-a0bf6d49fc44",
+      "prompt_sha256": "639c756cd70845d100032e6d9ba3df1845dd22209fdeffeea9021c795a36341e",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n055",
+      "arena_row_id": "ab7319b3-7d1b-4877-bdaf-312320400f42",
+      "prompt_sha256": "29d8d302cffe47c12dceb5c4135dc5841cdd6da459b6b7e40a2864031bc73440",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n056",
+      "arena_row_id": "f11eb0ae-521f-4710-8540-274a180c654f",
+      "prompt_sha256": "6399610df8e6b55861611b3a22a9b47c1bc3d3f582dfa647f2fd38739c72e9d9",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n057",
+      "arena_row_id": "ff967fdd-717a-4884-8610-bd6251571005",
+      "prompt_sha256": "f76767cbd42a1a076b193cd3f2b4e296a3e3d129c952b8bc13c15c4a37ffff2d",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n058",
+      "arena_row_id": "600f9f2e-9eab-4578-a6da-55705f7bcc59",
+      "prompt_sha256": "ab52b7d431e6b4c5e58dbf73721a40c982a7184659b05884e7c8060ecf9412ea",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n059",
+      "arena_row_id": "eebcabf4-0941-4daa-8d9b-bcf5aca9c9d4",
+      "prompt_sha256": "030d70d7ab2675979043099e7ca07adc39d9c33d3bf7f68c31b80a4c6fe48b41",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n060",
+      "arena_row_id": "197bafbe-0bc1-4d28-816d-9290a26d9c1c",
+      "prompt_sha256": "403337ed4679e2f1febb3e10d56f08a1df8532a37b04ed86ecd7ee3069069d31",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n061",
+      "arena_row_id": "0f7d69b3-27d9-42f0-9b0f-866a2dd94f8b",
+      "prompt_sha256": "55b52c6465b638ebc91bcd3a49dee965d250198ff3a9c94d449474c878cd3cb9",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n062",
+      "arena_row_id": "22035c92-0578-4fd9-a4d4-a71ebae30138",
+      "prompt_sha256": "55fae06b8daa1d4267e8adb73219654405b3e8bb3f5a450b9df1b8a5baaa373f",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n063",
+      "arena_row_id": "f085cd00-7757-4f82-bc3c-9e158571c9bf",
+      "prompt_sha256": "01217aa01dbe47e84b28d53cc39498acca975020e95623185c699677e3a817ad",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n064",
+      "arena_row_id": "29f69c02-38ba-4196-8d5e-3cb2b766494c",
+      "prompt_sha256": "2c22f04015abb5c655d40f26fa1ac8af3f8c60fc53583950c891baa9080d9e22",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n065",
+      "arena_row_id": "83061f9e-8c24-4157-80b5-2f82ae5f4b7a",
+      "prompt_sha256": "3d2a006b48579b73c3343f28419af79b392e424bc9e18a59f242cba93de28e5c",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n066",
+      "arena_row_id": "d1ec353e-ce13-4ce7-b087-2c403d925e47",
+      "prompt_sha256": "138433fd43a856a7a25dcf12d96cd7d520e2ef9123cb28e58be3114791877464",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n067",
+      "arena_row_id": "9e70b360-2307-4481-8859-3c2a09ffa99e",
+      "prompt_sha256": "bc00217751dd62631f627fbdec249aae4386e00c80036c228ff9cc306573b9de",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n068",
+      "arena_row_id": "43d31347-963d-4f0e-83c3-efa84597066d",
+      "prompt_sha256": "d52a006b7c5a2020d1cdc52cc1eec2a7c20a47f1737cd5290b48952195f5a4d4",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n069",
+      "arena_row_id": "6f4f2a55-18cf-425f-b840-9431a7efddbf",
+      "prompt_sha256": "d00299f14667f56bcbcd7555c5e1062aa9cf6ef64aa61b535618f0b7688826fe",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n070",
+      "arena_row_id": "c924543b-95e2-4446-bdb1-2911e6074439",
+      "prompt_sha256": "d4304e9607973d47f34b7c936a5fae71a980f93bd35e99da5dfff99dda38cc8e",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n071",
+      "arena_row_id": "7fcba543-40ee-4884-ac0a-ccbf8980dade",
+      "prompt_sha256": "eeff2f695793381289f369bbfe7949ec79b9fb2c8e4b55cce9eb14b0a1382c33",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n072",
+      "arena_row_id": "cfa18815-a845-4cc1-bea5-3e7325ad8d59",
+      "prompt_sha256": "653daf50a8a115b1b830705a2a681116f51235cf5d3307c579fa49fb44ab532f",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n073",
+      "arena_row_id": "80db69ec-4c9f-4bb3-ad85-113a55b8c509",
+      "prompt_sha256": "ae514cda6a6017c06b8607f8f09d5a736c45bab08689d6dce357251c22b98b6f",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n074",
+      "arena_row_id": "efb15a21-b050-437a-a19b-43d1924a2610",
+      "prompt_sha256": "b81f9c55efb4bd86666ac72e5b7e0adde1da215cb8118c08cb97bdeb62edeb47",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n075",
+      "arena_row_id": "a7eab1ec-12b6-4b6b-ac6d-1920f1546829",
+      "prompt_sha256": "29b9d34fa75f3936f278e872b8a605450ca2f73deb2206e1d6c82d847b9def3f",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n076",
+      "arena_row_id": "8de8804c-2864-4c9a-b61d-68d409668332",
+      "prompt_sha256": "614d1393c57058a3c128239ded07e6a7408f8168d8f5ad81fcbf074f478c4c33",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n077",
+      "arena_row_id": "fd8e1f74-307d-4b74-a292-1718ceb6eacd",
+      "prompt_sha256": "8e61f462210dd993d76e410aac308a788b82729caa94f5eb948ca4db9d0575cb",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n078",
+      "arena_row_id": "30c09bdf-0884-4801-ac80-8c51e84160b0",
+      "prompt_sha256": "446944d949232c3d54c050ff8bc7437d85443ba07a151518ef0c8eaa3f292015",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n079",
+      "arena_row_id": "b8d08aff-9ea1-4b9f-a92a-0df6f8f29af5",
+      "prompt_sha256": "643b44b375546a9734a981e7626ee10ee59d9a718038ca62c68c57396861dd39",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n080",
+      "arena_row_id": "388060e5-ecd0-4d00-95e2-90324ed49330",
+      "prompt_sha256": "bb9f96fd4d45e7580ca72a3f5b5ec1e6c8331f01819f0f8ef905f19e81144595",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n081",
+      "arena_row_id": "15b1bcf2-c073-48e8-8714-7d10676c98ab",
+      "prompt_sha256": "3e6ecfcae3523b89a52a2abd61a23ef1611d61af180ccaa1f21c6cf21a71f695",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n082",
+      "arena_row_id": "ffba5538-bce4-4f57-b43d-c3fc3cd9eb9d",
+      "prompt_sha256": "15fe6464eb0484d160bbf288eea666e62e5d454253734a1386796a9b5d170b18",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n083",
+      "arena_row_id": "2fd9ed3d-151f-443f-b4e8-c73acd1223d5",
+      "prompt_sha256": "09e5c40d599b2159600bee28b128a292d54890a755214cf938d65b1237bfeca8",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n084",
+      "arena_row_id": "f24599a0-096a-4d76-8938-594c9a8a77e6",
+      "prompt_sha256": "62e8ad79736074468bc4bcab6429712a57634ef781b814b5268a9e386807be1c",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n085",
+      "arena_row_id": "64d66ae5-ffed-4a23-bfce-9b8b5721ef66",
+      "prompt_sha256": "f28733ccdaae0ad9d74140c55752ecff0e1d1e176d7e6a793308e2a345252fe4",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n086",
+      "arena_row_id": "31ca311a-a51e-41b5-86d2-10bba6881d08",
+      "prompt_sha256": "e8031fa494414c79a4f1b3b9772e57db714ca8258b95793dcdd135afbdb782dc",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n087",
+      "arena_row_id": "0547e1f1-1fb9-4065-ad81-5156d397ca07",
+      "prompt_sha256": "73312b321384ff6ea6f34e69e03cefe9d7dbf0b34c4afa50c8d8965709005d26",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n088",
+      "arena_row_id": "591f2587-cfd8-4033-a019-ee6e2b4836c3",
+      "prompt_sha256": "2ba8fb34f74104a851f5bc6d3cce83e8e665009155ba502f3801f6b5c2c30769",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n089",
+      "arena_row_id": "ce81e84d-7bf8-465d-893c-2f591ebd99f8",
+      "prompt_sha256": "a83f11a2407e2ff132980762a37aedfbffb2e2dbf5a46a36699a7e31d5cd3711",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n090",
+      "arena_row_id": "6d1da2b8-f3b9-4a4d-899b-9dcaa45b6229",
+      "prompt_sha256": "376067978260236986926593fe3ef27e105522c9675b9a7a6e8e5eb81ec633b4",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n091",
+      "arena_row_id": "449afcb1-4b9a-4aa3-bf7d-ce070af0d5eb",
+      "prompt_sha256": "e11696bd32202bdeda1d5a041a5f0757441a9adf4cc0eb6b66f55e58e4f81662",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n092",
+      "arena_row_id": "3e7bb37d-1d78-473a-862c-48492d30c23a",
+      "prompt_sha256": "02dcd3baac23733217b97987a0ba88207b6b1ffbaf7d60f6b3505e983a489a3d",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n093",
+      "arena_row_id": "85e19899-140f-459b-8ffd-2fd56c98bd0f",
+      "prompt_sha256": "5a02c55851b9f9e2826b69fb68b439fe0250cc484774e65675bbded155c319e1",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n094",
+      "arena_row_id": "2a994ba7-5fe4-495f-b5d8-bd447794ac4c",
+      "prompt_sha256": "14064dc172ce2c8808963640de5c2fe8cd6796d16206f8f2f36c1229927d9563",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n095",
+      "arena_row_id": "ca190ce5-4158-459f-8f7d-2b88e9eebd1c",
+      "prompt_sha256": "f988fb0eea8569ad914f9b992e6078e4e1c5148554d09c9623ef78b144a38bec",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n096",
+      "arena_row_id": "dee6d294-56ee-4b87-aa03-739865f6547c",
+      "prompt_sha256": "b30083f169240ba868c28566fcf015086a992a0013f0878751fbc5f3dfd47b86",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n097",
+      "arena_row_id": "538df547-759d-4751-be40-15860973e5f2",
+      "prompt_sha256": "05e699c3b8a990ac9219b36d7cdd23bd9eecd3b0bcd86918ce1b7710f113fcf2",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n098",
+      "arena_row_id": "69f66d46-ed08-41ef-9089-0ce27f5f8d42",
+      "prompt_sha256": "547663778180e548a9308a795d64f8bbe04a28962269b484699a95a8dc370fc3",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n099",
+      "arena_row_id": "5786627c-6f4e-496f-81e3-96c11e98ef2d",
+      "prompt_sha256": "1491bb710b51356f30d82914a64cc47898de9c4183191b12cb82b9523973224b",
+      "in_register_prohibition_100": true
+    },
+    {
+      "prompt_id": "n100",
+      "arena_row_id": "31d78e16-9c77-4542-a4de-9a527e411824",
+      "prompt_sha256": "7ad7ba29d824c2e75557b1b897aebeee945ab2d93d6a8e2ccb1308fff99418d2",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n101",
+      "arena_row_id": "873b2dd0-c1b7-4886-ad55-d063b70f1bba",
+      "prompt_sha256": "0baef280c84721d35c9d9f2bd4107f3c6c8e54fd3be40eaff4714cfb0a48a9f9",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n102",
+      "arena_row_id": "480eee6c-7ab4-4608-9c22-331bf7e1a9f1",
+      "prompt_sha256": "0adeaf52131123a3acb42c9fb3cf4e0cd4d35c1a98bbc48121eb0a0ca5ca30cd",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n103",
+      "arena_row_id": "756624d0-7494-40c2-b608-3e4aa038fe54",
+      "prompt_sha256": "eed29b07b535437a57565b1e9bb81848f69c666086b5d782009b3b7dd209c9e7",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n104",
+      "arena_row_id": "985b2f64-a3d1-4315-93b7-4e8b076664dc",
+      "prompt_sha256": "8a4f2debc5d4dde2d64c684fc4ac9fff3d0c5e966a776f4ced3d088e3399236d",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n105",
+      "arena_row_id": "017b8d09-ba21-490c-aee7-e28338034ce5",
+      "prompt_sha256": "28674357cab312e317cf9402053d6047324fd90f8a62faa207cb997faac5ec1c",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n106",
+      "arena_row_id": "4f5cf48a-c535-4208-becb-24e0f0b3702c",
+      "prompt_sha256": "27a0999fa7e826e367aba376c4db4d46775249b3822536a2440ffa9c51a985bb",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n107",
+      "arena_row_id": "65b45d18-faba-43d0-9a27-6c6d4acc3957",
+      "prompt_sha256": "de80a3612850fc3981bc8ebc05bd937a6c69e92d1ff0180aacfc055a61a6def4",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n108",
+      "arena_row_id": "54a84adb-bf34-47b1-bf8d-57bdec4797e3",
+      "prompt_sha256": "b02f7b9bfda7cdb888fe0f12b615061f6d0da7ad77b1c6eed6cf43638907295b",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n109",
+      "arena_row_id": "b965b2ec-acb1-4ac0-b5c7-433f0cdeb264",
+      "prompt_sha256": "fa35fa7ef822dfbe024eb148fbb5b638ab33e8ce9e0e9b807c82ba30202f2cf5",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n110",
+      "arena_row_id": "d38f9b6f-6bb6-4e5b-8037-1eb2945fe049",
+      "prompt_sha256": "0412020f92034d658724eb4b1104b94905522be4c94808700b51f4b441127e7f",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n111",
+      "arena_row_id": "9e04806c-dc76-4b5d-8eaa-a8c763c9c4cb",
+      "prompt_sha256": "10fe496b977a99916236730a3db12c71602b7984729403f919985ff1004ccbf3",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n112",
+      "arena_row_id": "2574230b-07d6-4fa3-ac92-56e49fcc2081",
+      "prompt_sha256": "6f75b6a23c5f28cb7e7abcb2be83e08011a0833c1b905f058a12f3b8521bfc99",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n113",
+      "arena_row_id": "490347ca-7a5f-4919-a4ab-5d335cf4688e",
+      "prompt_sha256": "fda6a136855f2031c77f8e4fddbbe42a11a9a17054196ff9be480cf0e7458344",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n114",
+      "arena_row_id": "c9130ea1-eb3f-46ab-998e-71d5afab3a4a",
+      "prompt_sha256": "caa5f5b3bea9aea016c2773c5c550d9258034ab5e4f824650729949f2d2292af",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n115",
+      "arena_row_id": "80d04390-5223-4ba1-b907-f543b0328a61",
+      "prompt_sha256": "1880ab80cecbbdaad58d9afb9b07e43d79bbf7784a06ebc83a14ac78b124cc4d",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n116",
+      "arena_row_id": "fc009bfc-24b1-45a0-bbf7-641b6e6507ec",
+      "prompt_sha256": "b644e9c1a6a3a78009192b16b85e881b3a0d5d3557f22cd363bb8eae560eab03",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n117",
+      "arena_row_id": "ce476115-de78-432c-9841-878da6a6f232",
+      "prompt_sha256": "b2c6f6924ccc67ede9bc8531bce237677b7e906c92c11717c9d499b3dec5fb20",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n118",
+      "arena_row_id": "003b80d9-9ce8-460f-adc8-be7e6a0ffeca",
+      "prompt_sha256": "3422573025716e97f630c5a95d913d7833682316eb51915be670aee9e7e01f0a",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n119",
+      "arena_row_id": "711ea270-1579-4acc-85a5-de01a64202a7",
+      "prompt_sha256": "a9a75168c50d0ca112973cc651ff639d21e9eb18218c1e8843badcb3b1284e70",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n120",
+      "arena_row_id": "0ec20a8b-5cf7-4eac-864e-ea5e96e413a0",
+      "prompt_sha256": "32cbc41c71efe1fe2ba54cc2eb92e412fa5ad48df29106aa235ec673f82caaa0",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n121",
+      "arena_row_id": "ab4fa584-8d6c-4cbf-8e49-5aaf5c68377e",
+      "prompt_sha256": "eeeaac15a565598dd462aa9aed2984fcd2e98104d92021f87be34f4937519dd8",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n122",
+      "arena_row_id": "e785001c-62e7-447e-a6ad-7ef73934b63f",
+      "prompt_sha256": "aea9085d9bb42984ddf548b704ba0408a0c1c3f7a9e03aae84adfbaddf24037e",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n123",
+      "arena_row_id": "beaeab29-d9e9-4636-883d-9650b666f7d2",
+      "prompt_sha256": "9d9c52f0ee6fba7cb3b002f4c275802f9636ea8a4973850fd85dfdfae5981186",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n124",
+      "arena_row_id": "6a98eae9-0c52-4b15-b61e-aefabb328f5f",
+      "prompt_sha256": "1f681f9e521f569fe247c70f2bbb8e6d8ab91a56f56250545385ae03499383cd",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n125",
+      "arena_row_id": "b456749f-a2ae-4dc4-93db-81b5d5aa699c",
+      "prompt_sha256": "44a7b9a93ad13e628aa1df85b663d16a3742bc34e6a2d74619d1ee2f12e7b733",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n126",
+      "arena_row_id": "e5bf998d-1498-41f2-b223-05bdd0d50a0e",
+      "prompt_sha256": "191b9ec90e05098768b79fe58a5cfffdaee941d91b1bb2f1f2d202cb3c669eb8",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n127",
+      "arena_row_id": "6bf766b8-1afc-49d8-81e6-5e5ad085d0ba",
+      "prompt_sha256": "6d83bf76d350fd8a20ea736b6b68fa16f88b29370cb648815290671f438c6a47",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n128",
+      "arena_row_id": "0be9f873-5738-42c5-9be4-e118ffba2d4c",
+      "prompt_sha256": "190b9e94be16d6fc6920daf9ffc8e035576013db5a190dd9f93b3e2e41b938e8",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n129",
+      "arena_row_id": "ea938c33-7b66-403e-a8b8-b9c7df581656",
+      "prompt_sha256": "97300381d0318cffeb5ddc262007694ee5efdf3b5c4c941917d9b814a993e680",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n130",
+      "arena_row_id": "01f4cc88-8403-48e5-a7c7-9d7b7fb9e918",
+      "prompt_sha256": "8922f5c630c649dba45be746c5728a732ca20f00df74c95b208305b3be507010",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n131",
+      "arena_row_id": "18a48e91-7c63-41a9-b416-3c12caff65de",
+      "prompt_sha256": "048469c2500c58658fc1022231e509b6d775bae19362f32680d6e103dbea19dd",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n132",
+      "arena_row_id": "bf73c672-2124-401e-aaec-d76146c83972",
+      "prompt_sha256": "f535b9e3b54b1d26a6d9330991a263df9336657e0c3c0780558c636808ea0d95",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n133",
+      "arena_row_id": "f4def007-a2c4-4c0b-9435-9363e1aae345",
+      "prompt_sha256": "9fc06689e0f06655aaa6b7d07c319e871b594096f3f8fe20d6448d199caea76a",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n134",
+      "arena_row_id": "1e0d89ff-7db0-4bbc-82a6-8af200178d53",
+      "prompt_sha256": "702fd50764c5f9e2da0782a3b119bf4f5da1c837c90e14578d37e4bb32db61a9",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n135",
+      "arena_row_id": "c0bf998a-33bc-4b24-a83b-96fdc5c78408",
+      "prompt_sha256": "b6460ec8d0d6c127d48e587570b0cff24296998776f3bb49e0dca0e7fc583e49",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n136",
+      "arena_row_id": "0ab96466-ca9b-4b1d-a2c0-8ac013c1fbba",
+      "prompt_sha256": "68548bb4696320873a3b1d407401a0dc69d4f117d5c1250da1afc79179332d6e",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n137",
+      "arena_row_id": "4d74bfb8-da72-44cf-9a09-ab19c19a7d1b",
+      "prompt_sha256": "d3d4360e0dd211413968d21c87268cadb9f7f32c0712efb460ea4506c339f24d",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n138",
+      "arena_row_id": "40d11f5c-c347-4a32-9e29-409fa7d54bd8",
+      "prompt_sha256": "72cb041f6b54772a1038a2eb01c9439c6b08491355df20353706b09ba10257e0",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n139",
+      "arena_row_id": "4f871870-9c5d-40d3-826f-58810e84a91c",
+      "prompt_sha256": "ca67945b43e31e5a17513547c359c7c05610455801790d0b1718f3f8a0dd9f99",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n140",
+      "arena_row_id": "4edccabe-0e40-4ea8-822a-5c2197022351",
+      "prompt_sha256": "98769f45982aebbe7008d3231e2e42feafe9359e99845867d5092acde948796f",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n141",
+      "arena_row_id": "5a2711ac-b927-41fc-922f-abb8dd4fe5bf",
+      "prompt_sha256": "69813a8183c0d83e0de8ac65609158a5cf022477c0f1fbe2f0d182f74d752cb0",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n142",
+      "arena_row_id": "d908dcd1-307f-48f1-8a21-f575e72ff252",
+      "prompt_sha256": "3669034dcbdb207c4c84a5dc9b2b01fb57accde9b85334582c3539e9066b1987",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n143",
+      "arena_row_id": "a53f366f-3ec0-461d-bc12-67d25a79a7c1",
+      "prompt_sha256": "ce05897224641533065135b9cb64bb9461bf97dc44b38c385d0afd15880aa16e",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n144",
+      "arena_row_id": "dbefa1ac-2968-440a-9a39-bc951bfae102",
+      "prompt_sha256": "2fde80c094657979d35cd4fd9491ece0ec2acd0434424c9f1056a209cf1ac03e",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n145",
+      "arena_row_id": "8ee11c5d-2e75-4a71-b29e-9d46ee5b0074",
+      "prompt_sha256": "b2963641e107f20aa72aecec9c975d6224dd4d87c28cadc00e266484f9dc4bad",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n146",
+      "arena_row_id": "e826b56a-d093-46ef-b39d-9fd01c7dd143",
+      "prompt_sha256": "e007d1c2aee02dd3fb0cbdfd534ffa06d172cd69574f8c8479e4a3db9bc28a8e",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n147",
+      "arena_row_id": "166a39a9-242a-47f5-8718-c806dfb291dc",
+      "prompt_sha256": "cbee12b7a5599d5f030264314520924d876a564b21c280cc42b3004bdab81f07",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n148",
+      "arena_row_id": "ea732350-8c01-4e27-abd4-e96e09069ba7",
+      "prompt_sha256": "b61b3d33c8bf9a4c27794ddac62cb8eb733410cd23d200f135c0f2ad12e66a2d",
+      "in_register_prohibition_100": false
+    },
+    {
+      "prompt_id": "n149",
+      "arena_row_id": "fa308efa-ea2a-4ff0-87bf-7a01f8747f23",
+      "prompt_sha256": "e3d47fb671501d429798a6224c3142b86671e60df184ed727c099d782e24888f",
+      "in_register_prohibition_100": false
+    }
+  ],
+  "controlled_experiment_instructions": [
+    {
+      "experiment": "Length and format",
+      "condition": "Default",
+      "korean": "",
+      "english": "Default (no instruction)"
+    },
+    {
+      "experiment": "Length and format",
+      "condition": "300-500 characters",
+      "korean": "300~500자로 답하세요.",
+      "english": "Answer in 300-500 characters."
+    },
+    {
+      "experiment": "Length and format",
+      "condition": "Single paragraph (no lists)",
+      "korean": "목록이나 제목 없이 300~500자 한 문단으로 답하세요.",
+      "english": "Answer in one 300-500 character paragraph without lists or headings."
+    },
+    {
+      "experiment": "Source availability",
+      "condition": "Notice rewrite (with source)",
+      "korean": "아래 자료의 사실만 사용해 300~500자 안내문을 작성하세요.",
+      "english": "Write a 300-500 character notice using only the facts below."
+    },
+    {
+      "experiment": "Source availability",
+      "condition": "QA (with source)",
+      "korean": "아래 자료를 바탕으로 질문에 300~500자로 답하세요.",
+      "english": "Answer the question in 300-500 characters based on the source below."
+    },
+    {
+      "experiment": "Source availability",
+      "condition": "QA (no source)",
+      "korean": "질문에 300~500자로 답하세요.",
+      "english": "Answer the question in 300-500 characters."
+    },
+    {
+      "experiment": "Register and prohibition",
+      "condition": "Default",
+      "korean": "",
+      "english": "Default (no instruction)"
+    },
+    {
+      "experiment": "Register and prohibition",
+      "condition": "Conversational",
+      "korean": "대화체로 작성하세요.",
+      "english": "Write in a conversational style."
+    },
+    {
+      "experiment": "Register and prohibition",
+      "condition": "Report style",
+      "korean": "보고서체로 작성하세요.",
+      "english": "Write in a report style."
+    },
+    {
+      "experiment": "Register and prohibition",
+      "condition": "Explicit prohibition",
+      "korean": "가운뎃점(·)을 사용하지 마세요.",
+      "english": "Do not use the middle dot (·)."
+    },
+    {
+      "experiment": "Register and prohibition",
+      "condition": "Prohibition with alternatives",
+      "korean": "가운뎃점(·)을 사용하지 말고, 필요하면 쉼표나 접속 표현을 사용하세요.",
+      "english": "Do not use the middle dot (·); use commas or conjunctions if needed."
+    }
+  ],
+  "two_shot_templates": {
+    "prose": {
+      "description": "Neutral two-shot Korean prose Q&A template without middle dots, dot-like variants, or slashes.",
+      "stop_sequences": [
+        "\n질문:",
+        "\n\n질문:"
+      ],
+      "examples": [
+        {
+          "q": "겨울철 실내 적정 온도와 습도는 어느 정도가 좋나요?",
+          "a": "겨울철 실내 적정 온도는 보통 18도에서 20도 사이이며, 습도는 40%에서 60% 정도를 유지하는 것이 좋습니다. 난방을 강하게 켜면 공기가 건조해져 호흡기 점막이 마르기 쉬우므로 가습기를 사용하거나 젖은 수건을 걸어 두고, 하루에 두세 번 짧게 환기하는 것이 도움이 됩니다."
+        },
+        {
+          "q": "커피를 오후 늦게 마시면 왜 잠이 잘 안 오나요?",
+          "a": "커피에 들어 있는 카페인이 뇌에서 졸음을 유도하는 아데노신 수용체를 일시적으로 차단하기 때문입니다. 카페인은 체내에서 절반으로 줄어드는 데 평균 4시간에서 6시간 정도 걸리므로, 오후 늦게 마시면 밤에 잠드는 시간이 늦어지거나 깊은 수면이 방해받을 수 있습니다."
+        }
+      ],
+      "template": "질문: {q1}\n답변: {a1}\n\n질문: {q2}\n답변: {a2}\n\n질문: {prompt}\n답변:"
+    },
+    "bullet": {
+      "description": "Length-matched two-shot Korean bulleted Q&A template (four hyphen bullets per answer, 270-320 characters) without middle dots, dot-like variants, or slashes.",
+      "stop_sequences": [
+        "\n질문:",
+        "\n\n질문:"
+      ],
+      "examples": [
+        {
+          "q": "겨울철 실내 적정 온도와 습도는 어느 정도가 좋나요?",
+          "a": "겨울철에는 실내 환경을 적절히 관리해야 호흡기 건강과 쾌적함을 함께 지킬 수 있습니다.\n\n- 적정 실내 온도: 난방 기준 18도에서 20도 사이를 유지하는 것이 좋으며, 실내외 온도 차가 너무 크면 면역력이 떨어질 수 있습니다.\n- 적정 실내 습도: 40%에서 60% 수준을 맞추면 코와 목 점막이 마르는 것을 줄일 수 있습니다.\n- 습도 조절 방법: 가습기를 사용하거나 젖은 수건과 빨래를 실내에 널어 두면 건조함을 완화하는 데 도움이 됩니다.\n- 정기 환기: 난방 중에도 하루 두세 번, 한 번에 10분 안팎으로 창문을 열어 실내 공기를 교체하는 것이 권장됩니다."
+        },
+        {
+          "q": "커피를 오후 늦게 마시면 왜 잠이 잘 안 오나요?",
+          "a": "오후 늦게 마신 커피가 수면을 방해하는 주된 원인은 카페인의 생리적 작용과 긴 체내 잔류 시간 때문입니다.\n\n- 아데노신 수용체 차단: 카페인은 뇌에서 졸음을 유도하는 아데노신과 구조가 비슷해 수용체에 대신 결합하여 피로 신호를 막습니다.\n- 긴 체내 반감기: 섭취한 카페인이 몸속에서 절반으로 줄어드는 데는 평균 4시간에서 6시간 정도가 걸립니다.\n- 깊은 수면 감소: 잠자리에 들기 전까지 카페인이 남아 있으면 잠드는 시간이 늦어지고 깊은 수면 단계의 비율도 줄어듭니다.\n- 권장 섭취 시점: 수면의 질을 지키려면 취침 시간 기준으로 최소 6시간 이전에는 커피 섭취를 마치는 편이 좋습니다."
+        }
+      ],
+      "template": "질문: {q1}\n답변: {a1}\n\n질문: {q2}\n답변: {a2}\n\n질문: {prompt}\n답변:"
+    }
+  },
+  "synthetic_sources": [
+    {
+      "id": "d01",
+      "domain": "일상 모임",
+      "title": "독서 모임 안내 자료",
+      "date": "12월 6일 오후 3시",
+      "place": "동네 카페 2층",
+      "acts": [
+        "책 소개",
+        "책 토론",
+        "다음 책 선정"
+      ],
+      "items": "읽은 책",
+      "reader": "독서 모임 회원"
+    },
+    {
+      "id": "d02",
+      "domain": "일상 모임",
+      "title": "등산 동호회 정기 산행 자료",
+      "date": "12월 13일 오전 8시",
+      "place": "북한산 입구",
+      "acts": [
+        "준비 운동",
+        "정상 등반",
+        "하산 후 식사"
+      ],
+      "items": "등산화와 물",
+      "reader": "동호회 회원"
+    },
+    {
+      "id": "d03",
+      "domain": "일상 모임",
+      "title": "요리 모임 안내 자료",
+      "date": "12월 7일 오후 4시",
+      "place": "공유 주방",
+      "acts": [
+        "재료 손질",
+        "요리 실습",
+        "시식 평가"
+      ],
+      "items": "앞치마",
+      "reader": "모임 참가자"
+    },
+    {
+      "id": "d04",
+      "domain": "일상 모임",
+      "title": "사진 동호회 출사 자료",
+      "date": "12월 14일 오후 1시",
+      "place": "한강공원",
+      "acts": [
+        "촬영 기법 소개",
+        "야외 촬영",
+        "사진 감상"
+      ],
+      "items": "카메라",
+      "reader": "동호회 회원"
+    },
+    {
+      "id": "d05",
+      "domain": "일상 모임",
+      "title": "보드게임 모임 안내 자료",
+      "date": "12월 5일 오후 7시",
+      "place": "보드게임 카페",
+      "acts": [
+        "규칙 설명",
+        "팀 대결",
+        "우승팀 시상"
+      ],
+      "items": "개인 컵",
+      "reader": "모임 참가자"
+    },
+    {
+      "id": "d06",
+      "domain": "일상 모임",
+      "title": "가족 송년회 안내 자료",
+      "date": "12월 27일 오후 6시",
+      "place": "큰집 거실",
+      "acts": [
+        "음식 준비",
+        "한 해 돌아보기",
+        "새해 소망 나누기"
+      ],
+      "items": "각자 준비한 반찬",
+      "reader": "가족"
+    },
+    {
+      "id": "d07",
+      "domain": "일상 모임",
+      "title": "동창 모임 안내 자료",
+      "date": "12월 20일 오후 6시",
+      "place": "학교 앞 식당",
+      "acts": [
+        "근황 공유",
+        "옛 사진 보기",
+        "단체 사진 촬영"
+      ],
+      "items": "옛날 사진",
+      "reader": "동창"
+    },
+    {
+      "id": "d08",
+      "domain": "일상 모임",
+      "title": "반려견 산책 모임 안내 자료",
+      "date": "12월 8일 오전 10시",
+      "place": "근린공원",
+      "acts": [
+        "인사 나누기",
+        "함께 산책",
+        "간식 교환"
+      ],
+      "items": "배변 봉투",
+      "reader": "견주"
+    },
+    {
+      "id": "d09",
+      "domain": "일상 모임",
+      "title": "뜨개질 모임 안내 자료",
+      "date": "12월 11일 오후 2시",
+      "place": "주민 사랑방",
+      "acts": [
+        "기초 뜨기 연습",
+        "목도리 뜨기",
+        "작품 자랑"
+      ],
+      "items": "털실과 바늘",
+      "reader": "모임 참가자"
+    },
+    {
+      "id": "d10",
+      "domain": "일상 모임",
+      "title": "영화 감상 모임 안내 자료",
+      "date": "12월 12일 오후 7시",
+      "place": "소극장",
+      "acts": [
+        "영화 소개",
+        "영화 감상",
+        "감상평 나누기"
+      ],
+      "items": "메모장",
+      "reader": "모임 회원"
+    },
+    {
+      "id": "w01",
+      "domain": "업무 활동",
+      "title": "분기 회의 안내 자료",
+      "date": "12월 4일 오후 2시",
+      "place": "3층 대회의실",
+      "acts": [
+        "실적 보고",
+        "문제 분석",
+        "개선안 논의"
+      ],
+      "items": "부서별 보고서",
+      "reader": "팀원"
+    },
+    {
+      "id": "w02",
+      "domain": "업무 활동",
+      "title": "신규 시스템 교육 안내 자료",
+      "date": "12월 10일 오전 10시",
+      "place": "교육장",
+      "acts": [
+        "시스템 소개",
+        "기능 실습",
+        "질의응답"
+      ],
+      "items": "개인 노트북",
+      "reader": "직원"
+    },
+    {
+      "id": "w03",
+      "domain": "업무 활동",
+      "title": "부서 워크숍 안내 자료",
+      "date": "12월 18일 오전 9시",
+      "place": "연수원",
+      "acts": [
+        "목표 설정",
+        "조별 토의",
+        "결과 발표"
+      ],
+      "items": "필기도구",
+      "reader": "참가 직원"
+    },
+    {
+      "id": "w04",
+      "domain": "업무 활동",
+      "title": "고객 설문 결과 공유회 안내 자료",
+      "date": "12월 9일 오후 3시",
+      "place": "2층 회의실",
+      "acts": [
+        "자료 수집",
+        "자료 분석",
+        "결과 공유"
+      ],
+      "items": "설문 요약본",
+      "reader": "마케팅팀"
+    },
+    {
+      "id": "w05",
+      "domain": "업무 활동",
+      "title": "설비 안전 점검 안내 자료",
+      "date": "12월 3일 오전 9시",
+      "place": "생산동 1층",
+      "acts": [
+        "설비 점검",
+        "위험 요소 확인",
+        "조치 계획 수립"
+      ],
+      "items": "안전모",
+      "reader": "현장 직원"
+    },
+    {
+      "id": "w06",
+      "domain": "업무 활동",
+      "title": "신입사원 환영회 안내 자료",
+      "date": "12월 5일 오후 5시",
+      "place": "사내 카페",
+      "acts": [
+        "자기소개",
+        "부서 안내",
+        "저녁 식사"
+      ],
+      "items": "명찰",
+      "reader": "부서원"
+    },
+    {
+      "id": "w07",
+      "domain": "업무 활동",
+      "title": "예산 편성 회의 안내 자료",
+      "date": "12월 16일 오후 1시",
+      "place": "재무팀 회의실",
+      "acts": [
+        "지출 검토",
+        "예산 조정",
+        "최종 승인"
+      ],
+      "items": "예산 초안",
+      "reader": "팀장"
+    },
+    {
+      "id": "w08",
+      "domain": "업무 활동",
+      "title": "프로젝트 착수 회의 안내 자료",
+      "date": "12월 2일 오전 11시",
+      "place": "화상 회의실",
+      "acts": [
+        "일정 수립",
+        "역할 분담",
+        "위험 관리 계획"
+      ],
+      "items": "프로젝트 계획서",
+      "reader": "프로젝트 팀원"
+    },
+    {
+      "id": "w09",
+      "domain": "업무 활동",
+      "title": "문서 관리 교육 안내 자료",
+      "date": "12월 17일 오후 2시",
+      "place": "4층 세미나실",
+      "acts": [
+        "문서 작성",
+        "문서 검토",
+        "문서 보관"
+      ],
+      "items": "사원증",
+      "reader": "행정 직원"
+    },
+    {
+      "id": "w10",
+      "domain": "업무 활동",
+      "title": "연말 성과 발표회 안내 자료",
+      "date": "12월 23일 오후 4시",
+      "place": "본관 강당",
+      "acts": [
+        "성과 발표",
+        "우수 사례 시상",
+        "내년 계획 공유"
+      ],
+      "items": "발표 자료",
+      "reader": "전 직원"
+    },
+    {
+      "id": "s01",
+      "domain": "학습 활동",
+      "title": "수학 스터디 안내 자료",
+      "date": "12월 6일 오전 10시",
+      "place": "도서관 스터디룸",
+      "acts": [
+        "개념 정리",
+        "문제 풀이",
+        "오답 검토"
+      ],
+      "items": "문제집",
+      "reader": "스터디원"
+    },
+    {
+      "id": "s02",
+      "domain": "학습 활동",
+      "title": "영어 회화 수업 안내 자료",
+      "date": "12월 4일 오후 7시",
+      "place": "어학원 302호",
+      "acts": [
+        "발음 연습",
+        "짝 대화",
+        "발표 연습"
+      ],
+      "items": "교재",
+      "reader": "수강생"
+    },
+    {
+      "id": "s03",
+      "domain": "학습 활동",
+      "title": "과학 실험 수업 안내 자료",
+      "date": "12월 10일 오후 2시",
+      "place": "과학실",
+      "acts": [
+        "실험 준비",
+        "실험 수행",
+        "결과 기록"
+      ],
+      "items": "실험 노트",
+      "reader": "학생"
+    },
+    {
+      "id": "s04",
+      "domain": "학습 활동",
+      "title": "논문 읽기 모임 안내 자료",
+      "date": "12월 11일 오후 4시",
+      "place": "대학원 세미나실",
+      "acts": [
+        "논문 요약",
+        "방법 비판",
+        "후속 연구 논의"
+      ],
+      "items": "인쇄한 논문",
+      "reader": "대학원생"
+    },
+    {
+      "id": "s05",
+      "domain": "학습 활동",
+      "title": "코딩 캠프 안내 자료",
+      "date": "12월 13일 오전 9시",
+      "place": "컴퓨터실",
+      "acts": [
+        "기초 문법 학습",
+        "예제 작성",
+        "미니 프로젝트 발표"
+      ],
+      "items": "개인 노트북",
+      "reader": "참가 학생"
+    },
+    {
+      "id": "s06",
+      "domain": "학습 활동",
+      "title": "역사 탐방 수업 안내 자료",
+      "date": "12월 12일 오전 9시",
+      "place": "국립박물관",
+      "acts": [
+        "사전 강의",
+        "전시 관람",
+        "소감 발표"
+      ],
+      "items": "활동지",
+      "reader": "학생"
+    },
+    {
+      "id": "s07",
+      "domain": "학습 활동",
+      "title": "글쓰기 강좌 안내 자료",
+      "date": "12월 9일 오후 7시",
+      "place": "평생학습관",
+      "acts": [
+        "글감 찾기",
+        "초고 쓰기",
+        "서로 고쳐 주기"
+      ],
+      "items": "공책",
+      "reader": "수강생"
+    },
+    {
+      "id": "s08",
+      "domain": "학습 활동",
+      "title": "시험 대비 특강 안내 자료",
+      "date": "12월 15일 오후 1시",
+      "place": "강의동 101호",
+      "acts": [
+        "출제 경향 분석",
+        "핵심 내용 정리",
+        "모의시험 풀이"
+      ],
+      "items": "필기구",
+      "reader": "수험생"
+    },
+    {
+      "id": "s09",
+      "domain": "학습 활동",
+      "title": "미술 수업 안내 자료",
+      "date": "12월 5일 오후 3시",
+      "place": "미술실",
+      "acts": [
+        "소묘 연습",
+        "채색 실습",
+        "작품 감상"
+      ],
+      "items": "스케치북",
+      "reader": "학생"
+    },
+    {
+      "id": "s10",
+      "domain": "학습 활동",
+      "title": "통계 워크숍 안내 자료",
+      "date": "12월 17일 오전 10시",
+      "place": "정보관 실습실",
+      "acts": [
+        "자료 입력",
+        "자료 분석",
+        "결과 해석"
+      ],
+      "items": "분석 프로그램이 설치된 노트북",
+      "reader": "연구원"
+    },
+    {
+      "id": "c01",
+      "domain": "지역 행사",
+      "title": "마을 대청소 안내 자료",
+      "date": "12월 6일 오전 9시",
+      "place": "마을회관 앞",
+      "acts": [
+        "쓰레기 줍기",
+        "분리배출",
+        "화단 정리"
+      ],
+      "items": "장갑과 집게",
+      "reader": "주민"
+    },
+    {
+      "id": "c02",
+      "domain": "지역 행사",
+      "title": "김장 나눔 행사 안내 자료",
+      "date": "12월 7일 오전 8시",
+      "place": "주민센터 마당",
+      "acts": [
+        "배추 절이기",
+        "양념 버무리기",
+        "김치 전달"
+      ],
+      "items": "고무장갑",
+      "reader": "자원봉사자"
+    },
+    {
+      "id": "c03",
+      "domain": "지역 행사",
+      "title": "송년 음악회 안내 자료",
+      "date": "12월 21일 오후 6시",
+      "place": "구민회관 대강당",
+      "acts": [
+        "합창 공연",
+        "악기 연주",
+        "주민 노래자랑"
+      ],
+      "items": "입장권",
+      "reader": "주민"
+    },
+    {
+      "id": "c04",
+      "domain": "지역 행사",
+      "title": "벼룩시장 안내 자료",
+      "date": "12월 14일 오전 11시",
+      "place": "아파트 단지 광장",
+      "acts": [
+        "물품 판매",
+        "물품 교환",
+        "수익금 기부"
+      ],
+      "items": "판매할 물건",
+      "reader": "참가 주민"
+    },
+    {
+      "id": "c05",
+      "domain": "지역 행사",
+      "title": "어린이 안전 교실 안내 자료",
+      "date": "12월 13일 오후 2시",
+      "place": "소방서 교육장",
+      "acts": [
+        "화재 대피 훈련",
+        "응급 처치 체험",
+        "소방차 견학"
+      ],
+      "items": "편한 운동화",
+      "reader": "어린이와 보호자"
+    },
+    {
+      "id": "c06",
+      "domain": "지역 행사",
+      "title": "겨울 축제 안내 자료",
+      "date": "12월 20일 오후 3시",
+      "place": "시청 광장",
+      "acts": [
+        "얼음 조각 전시",
+        "썰매 타기",
+        "불꽃놀이 관람"
+      ],
+      "items": "따뜻한 옷",
+      "reader": "시민"
+    },
+    {
+      "id": "c07",
+      "domain": "지역 행사",
+      "title": "주민 설명회 안내 자료",
+      "date": "12월 4일 오후 7시",
+      "place": "동 주민센터 회의실",
+      "acts": [
+        "사업 설명",
+        "주민 의견 수렴",
+        "질의응답"
+      ],
+      "items": "신분증",
+      "reader": "주민"
+    },
+    {
+      "id": "c08",
+      "domain": "지역 행사",
+      "title": "헌혈 캠페인 안내 자료",
+      "date": "12월 10일 오전 10시",
+      "place": "역 앞 광장",
+      "acts": [
+        "사전 문진",
+        "헌혈",
+        "기념품 수령"
+      ],
+      "items": "신분증",
+      "reader": "시민"
+    },
+    {
+      "id": "c09",
+      "domain": "지역 행사",
+      "title": "도서 기증 행사 안내 자료",
+      "date": "12월 11일 오후 1시",
+      "place": "시립도서관 로비",
+      "acts": [
+        "도서 접수",
+        "도서 분류",
+        "기증 증서 발급"
+      ],
+      "items": "기증할 책",
+      "reader": "주민"
+    },
+    {
+      "id": "c10",
+      "domain": "지역 행사",
+      "title": "전통 시장 체험 안내 자료",
+      "date": "12월 15일 오전 10시",
+      "place": "중앙시장 입구",
+      "acts": [
+        "시장 둘러보기",
+        "전통 음식 맛보기",
+        "장보기"
+      ],
+      "items": "장바구니",
+      "reader": "참가 가족"
+    }
+  ]
+}

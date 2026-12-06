@@ -1,0 +1,8 @@
+numpy>=1.26.4
+pandas>=2.2.3
+scipy>=1.14.0
+statsmodels>=0.14.4
+matplotlib>=3.9.0
+openpyxl>=3.1.0
+# Optional (only required if running scripts/reconstruct_arena_prompts.py from Hugging Face):
+# datasets>=2.19.0
