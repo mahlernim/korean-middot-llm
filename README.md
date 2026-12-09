@@ -19,27 +19,27 @@ This repository provides all derived summary tables, anonymized document- and re
   - `panel_*.csv` (5 files): Anonymized document- and response-level numeric count matrices for KCI abstracts, Korean newspapers, Korean GitHub issues and pull requests, paired Korean Wikipedia introductions, and the 83-model benchmark responses.
   - `prompts_and_identifiers.json`: Researcher-authored synthetic sources, two-shot templates, verbatim experiment instructions, and Chatbot Arena prompt row IDs with SHA-256 verification hashes.
 - `source_data/`
-  - `Source_Data_Main_and_ED_Figures.xlsx`: Plotted source values for Main Figs. 1-5 and Extended Data Figs. 1-3.
+  - `Figure_Source_Data.xlsx`: Plotted source values for primary figures (Figs. 1-5) and additional figures (Figs. A1-A3).
 - `scripts/`
   - `metrics.py`: Deterministic rule-based detector for Hangul-flanked middle dots (`U+00B7`) and control punctuation marks.
   - `reproduce_stats.py`: Standalone script reproducing the statistical analyses directly from `data/`.
-  - `reproduce_figures.py`: Standalone script reproducing verification plots for Main Figs. 1-5 and Extended Data Figs. 1-3 and rebuilding `Source_Data_Main_and_ED_Figures.xlsx`.
+  - `reproduce_figures.py`: Standalone script reproducing verification plots for primary figures (Figs. 1-5) and additional figures (Figs. A1-A3) and rebuilding `Figure_Source_Data.xlsx`.
   - `reconstruct_arena_prompts.py`: Optional helper to recover the 200 benchmark and 150 replication Chatbot Arena Korean prompts from `lmarena-ai/arena-human-preference-140k` and verify SHA-256 hashes.
 - `tests/`
   - `test_metrics.py`: Unit tests for `scripts/metrics.py`.
 
-## Mapping to manuscript items
+## Mapping of analysis modules to data files
 
-| Manuscript item | File(s) in `data/` |
-| --- | --- |
-| Fig. 1, Table 1, Extended Data Table 1 | `summary_human_genres.csv`, `summary_llm_benchmark.csv` |
-| Fig. 2, Tables S2a-c | `summary_llm_benchmark.csv`, `summary_cross_marker_correlations.csv`, `panel_llm_benchmark_responses.csv` |
-| Fig. 3, Tables S3a-b | `summary_platforms_longitudinal.csv`, `summary_github_monthly.csv`, `summary_kci_lexical_strata.csv`, `panel_github_issues.csv` |
-| Fig. 4, Tables S3d-e | `summary_kci_disciplines.csv`, `summary_its_breaks.csv`, `summary_kci_halfyear_controls.csv`, `panel_kci_abstracts.csv`, `panel_news_articles.csv` |
-| Fig. 5, Tables S4-S6 | `summary_openweight_pairs.csv`, `summary_reasoning_models.csv`, `summary_within_model_experiments.csv` |
-| Extended Data Fig. 1, Tables S1b-d | `summary_historical_archives.csv` |
-| Extended Data Fig. 2, Tables S2d, S6b-c | `summary_anthropic_substitution.csv`, `summary_within_model_experiments.csv` |
-| Extended Data Fig. 3, Table S3c | `summary_news_repeated_outlets.csv`, `summary_gatekeeping_contrast.csv`, `panel_news_articles.csv`, `panel_github_issues.csv` |
+| Analysis component | Figures and tables | File(s) in `data/` |
+| --- | --- | --- |
+| Human genre stratification and input friction | Fig. 1, primary tables | `summary_human_genres.csv`, `summary_llm_benchmark.csv` |
+| Cross-ecosystem 83-model benchmark and controls | Fig. 2, Supplementary Tables S2a-c | `summary_llm_benchmark.csv`, `summary_cross_marker_correlations.csv`, `panel_llm_benchmark_responses.csv` |
+| Six-platform longitudinal trends and GitHub monthly tracking | Fig. 3, Supplementary Tables S3a-b | `summary_platforms_longitudinal.csv`, `summary_github_monthly.csv`, `summary_kci_lexical_strata.csv`, `panel_github_issues.csv` |
+| KCI disciplinary diffusion, placebo ITS and negative controls | Fig. 4, Supplementary Tables S3d-e | `summary_kci_disciplines.csv`, `summary_its_breaks.csv`, `summary_kci_halfyear_controls.csv`, `panel_kci_abstracts.csv`, `panel_news_articles.csv` |
+| Post-training pairs, exposed reasoning and prompt control | Fig. 5, Supplementary Tables S4-S6 | `summary_openweight_pairs.csv`, `summary_reasoning_models.csv`, `summary_within_model_experiments.csv` |
+| Historical authoring-software archives (1980-2026) | Additional Fig. A1, Supplementary Tables S1b-d | `summary_historical_archives.csv` |
+| Character substitution and source or format controls | Additional Fig. A2, Supplementary Tables S2d, S6b-c | `summary_anthropic_substitution.csv`, `summary_within_model_experiments.csv` |
+| Repeated news outlets and selective copy-editing gatekeeping | Additional Fig. A3, Supplementary Table S3c | `summary_news_repeated_outlets.csv`, `summary_gatekeeping_contrast.csv`, `panel_news_articles.csv`, `panel_github_issues.csv` |
 
 ## Reproduction (offline, Python 3.10+)
 

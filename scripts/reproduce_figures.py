@@ -1,4 +1,4 @@
-"""Reproduce Main Figures 1-5, Extended Data Figures 1-3, and NHB Source Data Excel from data/*.csv.
+"""Reproduce primary figures (Figs. 1-5), additional figures (Figs. A1-A3), and Figure_Source_Data.xlsx from data/*.csv.
 
 Usage:
   python scripts/reproduce_figures.py --out-dir figures_reproduced
@@ -56,9 +56,9 @@ def _half_to_year(h: str) -> float:
 
 
 def export_source_data() -> Path:
-    """Export publication-clean, 1-to-1 Source Data sheets for Main Figs. 1-5 and Extended Data Figs. 1-3."""
+    """Export publication-clean, 1-to-1 Source Data sheets for Figs. 1-5 and additional Figs. A1-A3."""
     SOURCE_DATA.mkdir(parents=True, exist_ok=True)
-    xlsx = SOURCE_DATA / "Source_Data_Main_and_ED_Figures.xlsx"
+    xlsx = SOURCE_DATA / "Figure_Source_Data.xlsx"
 
     hg = pd.read_csv(DATA / "summary_human_genres.csv")
     llm = pd.read_csv(DATA / "summary_llm_benchmark.csv")
@@ -323,10 +323,10 @@ def export_source_data() -> Path:
                           "prevalence_pct": round(float(cs["prevalence_pct"].mean()), 4)})
     ed2c_df = pd.DataFrame(ed2c_rows)
 
-    # ED Fig 3a: 13 repeated news outlets (clean English names + % units)
+    # Fig A3a: 13 repeated news outlets (clean English names + % units)
     ed3a_df = no.sort_values("prevalence_2025_2026H1_pct", ascending=False).reset_index(drop=True)
 
-    # ED Fig 3b: Selective copy-editing gate contrast
+    # Fig A3b: Selective copy-editing gate contrast
     ed3b_df = gate.copy()
 
     sheets = {
@@ -342,13 +342,13 @@ def export_source_data() -> Path:
         "Fig5a": fig5a_df,
         "Fig5b": fig5b_df,
         "Fig5c": fig5c_df,
-        "ED_Fig1a": ed1a_df,
-        "ED_Fig1b": ed1b_df,
-        "ED_Fig2a": ed2a_df,
-        "ED_Fig2b": ed2b_df,
-        "ED_Fig2c": ed2c_df,
-        "ED_Fig3a": ed3a_df,
-        "ED_Fig3b": ed3b_df,
+        "FigA1a": ed1a_df,
+        "FigA1b": ed1b_df,
+        "FigA2a": ed2a_df,
+        "FigA2b": ed2b_df,
+        "FigA2c": ed2c_df,
+        "FigA3a": ed3a_df,
+        "FigA3b": ed3b_df,
     }
     with pd.ExcelWriter(xlsx, engine="openpyxl") as writer:
         for name, df in sheets.items():
@@ -371,7 +371,7 @@ def main() -> None:
 
     its_df = pd.read_csv(DATA / "summary_its_breaks.csv")
     xlsx = export_source_data()
-    print(f"Exported NHB Source Data: {xlsx}")
+    print(f"Exported Figure Source Data: {xlsx}")
     if args.source_data_only:
         return
 
@@ -460,7 +460,7 @@ def main() -> None:
     ax3.set_ylabel("Prevalence (%)"); ax3.legend(fontsize=5.5); clean_ax(ax3)
     save_both(fig, out_dir, "fig5_mechanism_and_control")
 
-    # ED Fig 1: 1980-2026 archives
+    # Fig A1: 1980-2026 archives
     ar = pd.read_csv(DATA / "summary_historical_archives.csv")
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(7.2, 3.2))
     for name, grp in ar.groupby("archive"):
@@ -470,9 +470,9 @@ def main() -> None:
     ax2.plot(yh["x_mid"], yh["prevalence_pct"], marker="o", label="Middle dot", color="#3C5488")
     ax2.plot(yh["x_mid"], yh["alt_period_sub_pct"], marker="s", ls="--", label="ASCII period sub", color="#E64B35")
     ax2.legend(fontsize=6); clean_ax(ax2)
-    save_both(fig, out_dir, "ed_fig1_historical_archives")
+    save_both(fig, out_dir, "figA1_historical_archives")
 
-    # ED Fig 2: Anthropic substitution & source/format controls
+    # Fig A2: Anthropic substitution & source/format controls
     asub = pd.read_csv(DATA / "summary_anthropic_substitution.csv")
     m1 = we[we["experiment"] == "Length and format"]
     m2 = we[we["experiment"] == "Source availability"]
@@ -492,9 +492,9 @@ def main() -> None:
         ax3.plot(np.arange(len(m1_order)), s["prevalence_pct"], marker="o", ms=2.5)
     ax3.set_xticks(np.arange(len(m1_order))); ax3.set_xticklabels(["Default", "300-500c", "1 para"], fontsize=5.5)
     ax3.set_ylabel("Length & format (%)"); clean_ax(ax3)
-    save_both(fig, out_dir, "ed_fig2_substitution_and_tasks")
+    save_both(fig, out_dir, "figA2_substitution_and_tasks")
 
-    # ED Fig 3: 13 repeated news outlets & selective copy-editing gate contrast
+    # Fig A3: 13 repeated news outlets & selective copy-editing gate contrast
     no = pd.read_csv(DATA / "summary_news_repeated_outlets.csv").sort_values("prevalence_2025_2026H1_pct", ascending=False)
     gate = pd.read_csv(DATA / "summary_gatekeeping_contrast.csv")
     fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(8.2, 3.8))
@@ -508,7 +508,7 @@ def main() -> None:
     ax2.bar(xg + 0.18, gate["em_dash_prevalence_pct"], width=0.35, color="#E64B35", label="Em dash")
     ax2.set_xticks(xg); ax2.set_xticklabels(gate["period_label"], rotation=30, ha="right", fontsize=5.5)
     ax2.set_ylabel("Prevalence (%)"); ax2.legend(fontsize=6); clean_ax(ax2)
-    save_both(fig, out_dir, "ed_fig3_newsroom_gatekeeping")
+    save_both(fig, out_dir, "figA3_newsroom_gatekeeping")
     print(f"Generated 8 figures in {out_dir}")
 
 
