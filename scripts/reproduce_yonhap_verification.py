@@ -1,7 +1,7 @@
-"""Offline verification of Yonhap codepoint audit and repeated news outlet small-cluster inference.
+"""Offline verification of Yonhap codepoint audit, bootstrap CIs, and news small-cluster inference.
 
 Reads only public derived aggregates and anonymized count panels inside this repository.
-No raw third-party texts, network access, or private coding keys are required.
+No raw third-party texts, article IDs, network access, or private coding keys are required.
 """
 from __future__ import annotations
 
@@ -16,11 +16,14 @@ ROOT = Path(__file__).resolve().parents[1]
 YV = ROOT / "data" / "yonhap_verification"
 
 
-def verify_yonhap_aggregates() -> None:
+def verify_yonhap_aggregates_and_bootstrap() -> None:
     b2_cp = pd.read_csv(YV / "module_b2_annual_codepoints.csv").set_index("year")
     b2_3m = pd.read_csv(YV / "module_b2_complementary_3metrics.csv").set_index("year")
+    by_date = pd.read_csv(YV / "date_shifted_2010_2014_by_date.csv")
     mc = json.loads((YV / "module_c_summary.json").read_text(encoding="utf-8"))
     pre = json.loads((YV / "pre2010_u002e_summary.json").read_text(encoding="utf-8"))
+
+    assert len(by_date) == 60 and int(by_date["n_articles"].sum()) == 597
 
     mid_2010 = 100.0 * int(b2_cp.loc[2010, "U+00B7_articles"]) / int(b2_cp.loc[2010, "n_ok_articles"])
     mid_2014 = 100.0 * int(b2_cp.loc[2014, "U+00B7_articles"]) / int(b2_cp.loc[2014, "n_ok_articles"])
@@ -31,6 +34,32 @@ def verify_yonhap_aggregates() -> None:
 
     print(f"[OK] Date-shifted U+00B7: 2010={mid_2010:.1f}% -> 2014={mid_2014:.1f}% ({mid_2014 - mid_2010:+.1f} pp)")
     print(f"[OK] Date-shifted combined: 2010={comb_2010:.1f}%, 2012={comb_2012:.1f}%, 2013={comb_2013:.1f}%, 2014={comb_2014:.1f}% ({comb_2014 - comb_2010:+.1f} pp)")
+
+    # Exact date-clustered bootstrap (B=10,000, seed=20261221) from 60-row date table
+    d10 = by_date[by_date["year"] == 2010].sort_values("target_date")[["n_articles", "n_u00b7", "n_all_dots_or_period"]].to_numpy(dtype=float)
+    d14 = by_date[by_date["year"] == 2014].sort_values("target_date")[["n_articles", "n_u00b7", "n_all_dots_or_period"]].to_numpy(dtype=float)
+    rng = np.random.default_rng(20261221)
+    B = 10000
+    i10 = rng.integers(0, len(d10), size=(B, len(d10)))
+    i14 = rng.integers(0, len(d14), size=(B, len(d14)))
+    m10 = d10[i10, 1].sum(axis=1) / d10[i10, 0].sum(axis=1) * 100.0
+    m14 = d14[i14, 1].sum(axis=1) / d14[i14, 0].sum(axis=1) * 100.0
+    c10 = d10[i10, 2].sum(axis=1) / d10[i10, 0].sum(axis=1) * 100.0
+    c14 = d14[i14, 2].sum(axis=1) / d14[i14, 0].sum(axis=1) * 100.0
+    dm = m14 - m10
+    dc = c14 - c10
+    dd = dm - dc
+
+    dm_ci = (round(float(np.percentile(dm, 2.5)), 1), round(float(np.percentile(dm, 97.5)), 1))
+    dc_ci = (round(float(np.percentile(dc, 2.5)), 1), round(float(np.percentile(dc, 97.5)), 1))
+    dd_ci = (round(float(np.percentile(dd, 2.5)), 1), round(float(np.percentile(dd, 97.5)), 1))
+    assert dm_ci == (20.8, 42.5), f"Unexpected U+00B7 CI: {dm_ci}"
+    assert dc_ci == (-6.7, 19.2), f"Unexpected combined CI: {dc_ci}"
+    assert dd_ci == (16.7, 33.3), f"Unexpected contrast CI: {dd_ci}"
+    print(f"[OK] Date-clustered bootstrap (B=10,000, seed=20261221):")
+    print(f"     U+00B7 change: +{(mid_2014 - mid_2010):.1f} pp (95% CI {dm_ci[0]:.1f} to {dm_ci[1]:.1f})")
+    print(f"     Combined change: +{(comb_2014 - comb_2010):.1f} pp (95% CI {dc_ci[0]:.1f} to {dc_ci[1]:.1f})")
+    print(f"     Difference: +{((mid_2014 - mid_2010) - (comb_2014 - comb_2010)):.1f} pp (95% CI {dd_ci[0]:.1f} to {dd_ci[1]:.1f})")
 
     expected_tok = {
         "B2_core|U+002E": (68, 78, "87.2"),
@@ -113,9 +142,9 @@ def verify_news_small_cluster() -> None:
 
 
 def main() -> None:
-    verify_yonhap_aggregates()
+    verify_yonhap_aggregates_and_bootstrap()
     verify_news_small_cluster()
-    print("ALL YONHAP AND SMALL-CLUSTER OFFLINE CHECKS PASSED.")
+    print("ALL YONHAP, BOOTSTRAP, AND SMALL-CLUSTER OFFLINE CHECKS PASSED.")
 
 
 if __name__ == "__main__":

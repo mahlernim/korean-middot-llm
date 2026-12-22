@@ -2,16 +2,16 @@
 
 All notable reproducibility and documentation updates to the journal-neutral release package are recorded here.
 
-## 2026-12-22 (v2.0)
+## 2026-12-22 (v2.1)
 
-- **Yonhap News verification aggregates (`data/yonhap_verification/`):** Added 8 public aggregate files covering the 2005-2014 codepoint decomposition, 2010-2014 date-shifted sample (`n = 597`), blinded functional coding summaries (no private keys or article snippets), 2025-2026 sensitivity checks, and 1990-2009 U+002E check (`36/40`, 90.0%).
-- **Small-cluster & aggregate verification (`scripts/reproduce_yonhap_verification.py`):** Added offline checks for Yonhap endpoint transitions, single-rounded coding counts, and small-cluster inference (`t(df = 12)` and exact null-imposed Rademacher wild cluster bootstrap, 8,192 sign combinations) across the 13 repeated news outlets.
-- **Single source workbook (`source_data/Figure_Source_Data.xlsx`):** Replaced the 19-sheet workbook with the consolidated 23-sheet workbook reflecting mixed-genre separation, discipline 95% *t*-CIs, prevalence-matched KCI indices, and single-rounded Claude Opus 5 density (`5.054995` -> `5.05`).
-- **Consolidated v2 instruction & density corrections (previously staged on 2026-12-16; supersedes `2880438` as latest `main` while preserving commit `2880438` permanently for preprint continuity):**
-  - Replaced five abbreviated paraphrases in `data/prompts_and_identifiers.json` with verbatim Korean instructions and assembly templates verified against all 7,520 main requests, and added `data/auxiliary_prompt_identifiers.json` (40 Arena IDs/hashes, total 390 verified prompts).
-  - Corrected KatFish human density denominator to Hangul syllables (`0.0072`) and harmonized all 68 rows of `summary_within_model_experiments.csv`.
-  - Added the 8,000-row anonymized count matrix `data/panel_within_model_experiments.csv`.
-  - Separated three-period government news (`summary_government_periods.csv`) and clarified GitHub monthly repository-first prevalence vs. all-post density columns.
+- **Date-level Yonhap bootstrap reproduction (`data/yonhap_verification/date_shifted_2010_2014_by_date.csv`, `scripts/reproduce_yonhap_verification.py`):** Added a 60-row date-level count table (`target_date`, `year`, `n_articles`, `n_u00b7`, `n_all_dots_or_period`; no article IDs or text) and exact 10,000-replicate date-clustered bootstrap verification (`seed = 20261221`) reproducing all three 2010-2014 endpoint CIs (`20.8 to 42.5`, `-6.7 to 19.2`, and `16.7 to 33.3 pp`).
+- **Fixed `scripts/reproduce_figures.py` overwrite bug:** `export_source_data()` now writes a reference workbook inside `--out-dir` (`reference_source_data.xlsx`) instead of overwriting `source_data/Figure_Source_Data.xlsx`, preserving the authoritative 23-sheet workbook untouched.
+- **Byte-consistent line endings:** Normalized all text files to LF endings so archives generated from the tagged release match the repository tree byte-for-byte.
+- **Updated Excel README metadata (`source_data/Figure_Source_Data.xlsx`):** Clarified nine primary corpora (plus newspaper cross-check and KatFish mixed benchmark) and clarified `Fig2b` non-standard dot series excluding `U+00B7` co-occurrence.
+
+## 2026-12-22 (v2.0, commit `2652047`)
+
+- Added 8 public aggregate Yonhap verification files (`data/yonhap_verification/`), small-cluster news inference script (`scripts/reproduce_yonhap_verification.py`), single 23-sheet `source_data/Figure_Source_Data.xlsx`, verbatim Korean instructions (`data/prompts_and_identifiers.json`), 40 auxiliary Arena IDs (`data/auxiliary_prompt_identifiers.json`), KatFish Hangul-syllable density fix, and the 8,000-row anonymized within-model panel (`data/panel_within_model_experiments.csv`).
 
 ## 2026-12-13 (commit `2880438`)
 

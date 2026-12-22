@@ -55,10 +55,10 @@ def _half_to_year(h: str) -> float:
     return int(h[:4]) + (0.25 if h.endswith("H1") else 0.75)
 
 
-def export_source_data() -> Path:
-    """Export publication-clean, 1-to-1 Source Data sheets for Figs. 1-5 and additional Figs. A1-A3."""
-    SOURCE_DATA.mkdir(parents=True, exist_ok=True)
-    xlsx = SOURCE_DATA / "Figure_Source_Data.xlsx"
+def export_source_data(out_dir: Path) -> Path:
+    """Write a reference workbook inside out_dir without overwriting source_data/Figure_Source_Data.xlsx."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    xlsx = out_dir / "reference_source_data.xlsx"
 
     hg = pd.read_csv(DATA / "summary_human_genres.csv")
     llm = pd.read_csv(DATA / "summary_llm_benchmark.csv")
@@ -369,14 +369,13 @@ def main() -> None:
     ap.add_argument("--source-data-only", action="store_true")
     args = ap.parse_args()
 
-    its_df = pd.read_csv(DATA / "summary_its_breaks.csv")
-    xlsx = export_source_data()
-    print(f"Exported Figure Source Data: {xlsx}")
-    if args.source_data_only:
-        return
-
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    its_df = pd.read_csv(DATA / "summary_its_breaks.csv")
+    xlsx = export_source_data(out_dir)
+    print(f"Exported reference workbook (authoritative source_data/Figure_Source_Data.xlsx untouched): {xlsx}")
+    if args.source_data_only:
+        return
 
     # Fig 1: Human genre spectrum
     hg = pd.read_csv(DATA / "summary_human_genres.csv")
