@@ -1,8 +1,8 @@
-genre,tier,period,n,included,prevalence_pct,ci_lo_pct,ci_hi_pct,density_per_1k
-Hotel reviews (MAiDE-up),Everyday digital,Published 2025,1000,0,0.0,0.0,0.3827,0.0
+﻿genre,tier,period,n,included,prevalence_pct,ci_lo_pct,ci_hi_pct,density_per_1k
+Hotel reviews (MAiDE-up),Everyday digital,Published 2025,1000,0,0,0,0.3827,0
 Online messenger (NIKL OM),Everyday digital,2021,23730,4,0.0169,0.0066,0.0433,0.0006
 App Store mobile reviews,Everyday digital,2025-2026,27177,7,0.0258,0.0125,0.0532,0.0065
-"Essays, poems and abstracts (KatFish)",Everyday digital,Published 2025,470,1,0.2128,0.0376,1.1952,0.0051
+"Essays, poems and abstracts (KatFish)",Everyday digital,Published 2025,470,1,0.2128,0.0376,1.1952,0.0072
 GitHub issues and PRs (pre-LLM),Everyday digital,2018-2022,6692,22,0.3288,0.2172,0.4973,0.0515
 Online postings (NIKL OPM 2022),Everyday digital,2022,17466,87,0.4981,0.404,0.614,0.0814
 Wikipedia introductions (paired),Community and academic,2022-10,4488,185,4.1221,3.5786,4.744,0.7886

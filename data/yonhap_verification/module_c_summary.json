@@ -1,0 +1,737 @@
+{
+  "r1_meta": {
+    "reviewer": "R1",
+    "exported_at": "2026-12-21T09:49:18.459Z",
+    "total_items_in_key": 291,
+    "judged_items": 291,
+    "missing_items": 0,
+    "n_notes_nonempty": 0,
+    "total_articles_judged": 156,
+    "articles_by_block": {
+      "B2_core": 127,
+      "early_2005_2009_318D": 19,
+      "sens_2013_02_15": 10
+    }
+  },
+  "token_level_by_block_and_codepoint": {
+    "B2_core|U+002E": {
+      "n_tokens": 78,
+      "counts": {
+        "coordinate": 68,
+        "name_foreign_date": 2,
+        "header_table_list": 4,
+        "other_fp": 4,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.8718,
+      "coord_rate_excl_uncertain": 0.8718,
+      "coord_rate_uncertain_as_coord": 0.8718
+    },
+    "B2_core|U+00B7": {
+      "n_tokens": 68,
+      "counts": {
+        "coordinate": 63,
+        "name_foreign_date": 2,
+        "header_table_list": 2,
+        "other_fp": 1,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.9265,
+      "coord_rate_excl_uncertain": 0.9265,
+      "coord_rate_uncertain_as_coord": 0.9265
+    },
+    "B2_core|U+318D": {
+      "n_tokens": 85,
+      "counts": {
+        "coordinate": 83,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 1
+      },
+      "coord_rate_strict": 0.9765,
+      "coord_rate_excl_uncertain": 0.9881,
+      "coord_rate_uncertain_as_coord": 0.9882
+    },
+    "early_2005_2009_318D|U+002E": {
+      "n_tokens": 2,
+      "counts": {
+        "coordinate": 2,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "early_2005_2009_318D|U+318D": {
+      "n_tokens": 29,
+      "counts": {
+        "coordinate": 28,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.9655,
+      "coord_rate_excl_uncertain": 0.9655,
+      "coord_rate_uncertain_as_coord": 0.9655
+    },
+    "sens_2013_02_15|U+002E": {
+      "n_tokens": 12,
+      "counts": {
+        "coordinate": 10,
+        "name_foreign_date": 0,
+        "header_table_list": 2,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.8333,
+      "coord_rate_excl_uncertain": 0.8333,
+      "coord_rate_uncertain_as_coord": 0.8333
+    },
+    "sens_2013_02_15|U+00B7": {
+      "n_tokens": 7,
+      "counts": {
+        "coordinate": 7,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "sens_2013_02_15|U+318D": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 10,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    }
+  },
+  "article_level_by_block_and_codepoint": {
+    "B2_core|U+002E": {
+      "n_articles_with_cp": 53,
+      "n_articles_ge1_coord": 46,
+      "rate_ge1_coord": 0.8679,
+      "n_articles_ge1_coord_or_unc": 46,
+      "rate_ge1_coord_or_unc": 0.8679,
+      "n_articles_all_tokens_coord": 45,
+      "n_articles_with_uncertain": 0
+    },
+    "B2_core|U+00B7": {
+      "n_articles_with_cp": 43,
+      "n_articles_ge1_coord": 38,
+      "rate_ge1_coord": 0.8837,
+      "n_articles_ge1_coord_or_unc": 38,
+      "rate_ge1_coord_or_unc": 0.8837,
+      "n_articles_all_tokens_coord": 38,
+      "n_articles_with_uncertain": 0
+    },
+    "B2_core|U+318D": {
+      "n_articles_with_cp": 47,
+      "n_articles_ge1_coord": 47,
+      "rate_ge1_coord": 1.0,
+      "n_articles_ge1_coord_or_unc": 47,
+      "rate_ge1_coord_or_unc": 1.0,
+      "n_articles_all_tokens_coord": 45,
+      "n_articles_with_uncertain": 1
+    },
+    "early_2005_2009_318D|U+002E": {
+      "n_articles_with_cp": 2,
+      "n_articles_ge1_coord": 2,
+      "rate_ge1_coord": 1.0,
+      "n_articles_ge1_coord_or_unc": 2,
+      "rate_ge1_coord_or_unc": 1.0,
+      "n_articles_all_tokens_coord": 2,
+      "n_articles_with_uncertain": 0
+    },
+    "early_2005_2009_318D|U+318D": {
+      "n_articles_with_cp": 19,
+      "n_articles_ge1_coord": 18,
+      "rate_ge1_coord": 0.9474,
+      "n_articles_ge1_coord_or_unc": 18,
+      "rate_ge1_coord_or_unc": 0.9474,
+      "n_articles_all_tokens_coord": 18,
+      "n_articles_with_uncertain": 0
+    },
+    "sens_2013_02_15|U+002E": {
+      "n_articles_with_cp": 10,
+      "n_articles_ge1_coord": 10,
+      "rate_ge1_coord": 1.0,
+      "n_articles_ge1_coord_or_unc": 10,
+      "rate_ge1_coord_or_unc": 1.0,
+      "n_articles_all_tokens_coord": 8,
+      "n_articles_with_uncertain": 0
+    },
+    "sens_2013_02_15|U+00B7": {
+      "n_articles_with_cp": 3,
+      "n_articles_ge1_coord": 3,
+      "rate_ge1_coord": 1.0,
+      "n_articles_ge1_coord_or_unc": 3,
+      "rate_ge1_coord_or_unc": 1.0,
+      "n_articles_all_tokens_coord": 3,
+      "n_articles_with_uncertain": 0
+    },
+    "sens_2013_02_15|U+318D": {
+      "n_articles_with_cp": 10,
+      "n_articles_ge1_coord": 10,
+      "rate_ge1_coord": 1.0,
+      "n_articles_ge1_coord_or_unc": 10,
+      "rate_ge1_coord_or_unc": 1.0,
+      "n_articles_all_tokens_coord": 10,
+      "n_articles_with_uncertain": 0
+    }
+  },
+  "token_level_by_year_and_codepoint": {
+    "2005|U+318D": {
+      "n_tokens": 7,
+      "counts": {
+        "coordinate": 7,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2006|U+002E": {
+      "n_tokens": 1,
+      "counts": {
+        "coordinate": 1,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2006|U+318D": {
+      "n_tokens": 9,
+      "counts": {
+        "coordinate": 9,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2007|U+318D": {
+      "n_tokens": 6,
+      "counts": {
+        "coordinate": 6,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2008|U+002E": {
+      "n_tokens": 1,
+      "counts": {
+        "coordinate": 1,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2008|U+318D": {
+      "n_tokens": 3,
+      "counts": {
+        "coordinate": 2,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.6667,
+      "coord_rate_excl_uncertain": 0.6667,
+      "coord_rate_uncertain_as_coord": 0.6667
+    },
+    "2009|U+318D": {
+      "n_tokens": 4,
+      "counts": {
+        "coordinate": 4,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2010|U+002E": {
+      "n_tokens": 44,
+      "counts": {
+        "coordinate": 41,
+        "name_foreign_date": 1,
+        "header_table_list": 2,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.9318,
+      "coord_rate_excl_uncertain": 0.9318,
+      "coord_rate_uncertain_as_coord": 0.9318
+    },
+    "2010|U+00B7": {
+      "n_tokens": 4,
+      "counts": {
+        "coordinate": 3,
+        "name_foreign_date": 1,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.75,
+      "coord_rate_excl_uncertain": 0.75,
+      "coord_rate_uncertain_as_coord": 0.75
+    },
+    "2010|U+318D": {
+      "n_tokens": 17,
+      "counts": {
+        "coordinate": 17,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2011|U+002E": {
+      "n_tokens": 23,
+      "counts": {
+        "coordinate": 21,
+        "name_foreign_date": 0,
+        "header_table_list": 2,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.913,
+      "coord_rate_excl_uncertain": 0.913,
+      "coord_rate_uncertain_as_coord": 0.913
+    },
+    "2011|U+00B7": {
+      "n_tokens": 9,
+      "counts": {
+        "coordinate": 9,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2011|U+318D": {
+      "n_tokens": 24,
+      "counts": {
+        "coordinate": 24,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2012|U+002E": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 6,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 4,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.6,
+      "coord_rate_excl_uncertain": 0.6,
+      "coord_rate_uncertain_as_coord": 0.6
+    },
+    "2012|U+00B7": {
+      "n_tokens": 20,
+      "counts": {
+        "coordinate": 20,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2012|U+318D": {
+      "n_tokens": 29,
+      "counts": {
+        "coordinate": 28,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.9655,
+      "coord_rate_excl_uncertain": 0.9655,
+      "coord_rate_uncertain_as_coord": 0.9655
+    },
+    "2013|U+002E": {
+      "n_tokens": 13,
+      "counts": {
+        "coordinate": 10,
+        "name_foreign_date": 1,
+        "header_table_list": 2,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.7692,
+      "coord_rate_excl_uncertain": 0.7692,
+      "coord_rate_uncertain_as_coord": 0.7692
+    },
+    "2013|U+00B7": {
+      "n_tokens": 26,
+      "counts": {
+        "coordinate": 25,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.9615,
+      "coord_rate_excl_uncertain": 0.9615,
+      "coord_rate_uncertain_as_coord": 0.9615
+    },
+    "2013|U+318D": {
+      "n_tokens": 23,
+      "counts": {
+        "coordinate": 22,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 1
+      },
+      "coord_rate_strict": 0.9565,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    },
+    "2014|U+00B7": {
+      "n_tokens": 16,
+      "counts": {
+        "coordinate": 13,
+        "name_foreign_date": 1,
+        "header_table_list": 1,
+        "other_fp": 1,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 0.8125,
+      "coord_rate_excl_uncertain": 0.8125,
+      "coord_rate_uncertain_as_coord": 0.8125
+    },
+    "2014|U+318D": {
+      "n_tokens": 2,
+      "counts": {
+        "coordinate": 2,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_rate_strict": 1.0,
+      "coord_rate_excl_uncertain": 1.0,
+      "coord_rate_uncertain_as_coord": 1.0
+    }
+  },
+  "sens_2013_02_15_same_article_consistency": {
+    "n_articles": 10,
+    "period_and_araea_both_present": 10,
+    "both_ge1_coord": 10,
+    "period_coord_only": 0,
+    "araea_coord_only": 0,
+    "neither_coord": 0
+  },
+  "weighted_b2_2010_2014": [
+    {
+      "year": 2010,
+      "b2_denom1_total_articles": 120,
+      "b2_denom2_sampled_pos_articles": 33,
+      "weighted_pos_pop_check": 33.0,
+      "raw_u00b7_pct": 1.67,
+      "adj_u00b7_strict_pct": 0.83,
+      "adj_u00b7_incl_unc_pct": 0.83,
+      "raw_anydot_pct": 9.17,
+      "adj_anydot_strict_pct": 8.33,
+      "adj_anydot_incl_unc_pct": 8.33,
+      "raw_any_or_per_pct": 27.5,
+      "adj_any_or_per_strict_pct": 25.83,
+      "adj_any_or_per_incl_unc_pct": 25.83
+    },
+    {
+      "year": 2011,
+      "b2_denom1_total_articles": 120,
+      "b2_denom2_sampled_pos_articles": 32,
+      "weighted_pos_pop_check": 32.0,
+      "raw_u00b7_pct": 3.33,
+      "adj_u00b7_strict_pct": 3.33,
+      "adj_u00b7_incl_unc_pct": 3.33,
+      "raw_anydot_pct": 13.33,
+      "adj_anydot_strict_pct": 13.33,
+      "adj_anydot_incl_unc_pct": 13.33,
+      "raw_any_or_per_pct": 26.67,
+      "adj_any_or_per_strict_pct": 25.0,
+      "adj_any_or_per_incl_unc_pct": 25.0
+    },
+    {
+      "year": 2012,
+      "b2_denom1_total_articles": 117,
+      "b2_denom2_sampled_pos_articles": 30,
+      "weighted_pos_pop_check": 51.0,
+      "raw_u00b7_pct": 22.22,
+      "adj_u00b7_strict_pct": 22.22,
+      "adj_u00b7_incl_unc_pct": 22.22,
+      "raw_anydot_pct": 41.03,
+      "adj_anydot_strict_pct": 41.03,
+      "adj_anydot_incl_unc_pct": 41.03,
+      "raw_any_or_per_pct": 43.59,
+      "adj_any_or_per_strict_pct": 41.88,
+      "adj_any_or_per_incl_unc_pct": 41.88
+    },
+    {
+      "year": 2013,
+      "b2_denom1_total_articles": 120,
+      "b2_denom2_sampled_pos_articles": 19,
+      "weighted_pos_pop_check": 53.0,
+      "raw_u00b7_pct": 38.33,
+      "adj_u00b7_strict_pct": 35.14,
+      "adj_u00b7_incl_unc_pct": 35.14,
+      "raw_anydot_pct": 43.33,
+      "adj_anydot_strict_pct": 40.14,
+      "adj_anydot_incl_unc_pct": 40.14,
+      "raw_any_or_per_pct": 44.17,
+      "adj_any_or_per_strict_pct": 40.14,
+      "adj_any_or_per_incl_unc_pct": 40.14
+    },
+    {
+      "year": 2014,
+      "b2_denom1_total_articles": 120,
+      "b2_denom2_sampled_pos_articles": 13,
+      "weighted_pos_pop_check": 40.0,
+      "raw_u00b7_pct": 32.5,
+      "adj_u00b7_strict_pct": 24.38,
+      "adj_u00b7_incl_unc_pct": 24.38,
+      "raw_anydot_pct": 33.33,
+      "adj_anydot_strict_pct": 25.21,
+      "adj_anydot_incl_unc_pct": 25.21,
+      "raw_any_or_per_pct": 33.33,
+      "adj_any_or_per_strict_pct": 25.21,
+      "adj_any_or_per_incl_unc_pct": 25.21
+    }
+  ],
+  "inter_rater_r1_vs_r2": null,
+  "sensitivity_2025_2026_offline": {
+    "note": "Offline sensitivity using yonhap_metrics.jsonl (no section tags stored in baseline jsonl; section composition remains unadjusted limitation).",
+    "periods": [
+      {
+        "label": "1990-2024",
+        "n_articles": 4163,
+        "n_dates": 409,
+        "median_hangul": 449,
+        "mean_hangul": 555.2,
+        "rate_middot_pct": 13.93,
+        "rate_anydot_pct": 16.74,
+        "rate_any_or_per_pct": 35.89,
+        "density_middot_1k": 0.619,
+        "density_mid_plus_per_1k": 1.52
+      },
+      {
+        "label": "2015-2024",
+        "n_articles": 1084,
+        "n_dates": 119,
+        "median_hangul": 510,
+        "mean_hangul": 590.2,
+        "rate_middot_pct": 38.19,
+        "rate_anydot_pct": 38.47,
+        "rate_any_or_per_pct": 38.47,
+        "density_middot_1k": 1.646,
+        "density_mid_plus_per_1k": 1.647
+      },
+      {
+        "label": "2020-2024",
+        "n_articles": 519,
+        "n_dates": 59,
+        "median_hangul": 519,
+        "mean_hangul": 600.0,
+        "rate_middot_pct": 40.46,
+        "rate_anydot_pct": 40.46,
+        "rate_any_or_per_pct": 40.46,
+        "density_middot_1k": 1.859,
+        "density_mid_plus_per_1k": 1.863
+      },
+      {
+        "label": "2025-2026_all",
+        "n_articles": 419,
+        "n_dates": 54,
+        "median_hangul": 656,
+        "mean_hangul": 704.0,
+        "rate_middot_pct": 54.65,
+        "rate_anydot_pct": 56.32,
+        "rate_any_or_per_pct": 56.32,
+        "density_middot_1k": 2.387,
+        "density_mid_plus_per_1k": 2.387
+      },
+      {
+        "label": "2025-2026_day_le_15 (1 date/mo)",
+        "n_articles": 225,
+        "n_dates": 31,
+        "median_hangul": 656,
+        "mean_hangul": 701.1,
+        "rate_middot_pct": 50.22,
+        "rate_anydot_pct": 53.33,
+        "rate_any_or_per_pct": 53.33,
+        "density_middot_1k": 2.301,
+        "density_mid_plus_per_1k": 2.301
+      },
+      {
+        "label": "2025-2026_day_gt_15 (1 date/mo)",
+        "n_articles": 194,
+        "n_dates": 23,
+        "median_hangul": 656,
+        "mean_hangul": 707.4,
+        "rate_middot_pct": 59.79,
+        "rate_anydot_pct": 59.79,
+        "rate_any_or_per_pct": 59.79,
+        "density_middot_1k": 2.485,
+        "density_mid_plus_per_1k": 2.485
+      }
+    ],
+    "lpm_2025_2026_vs_2015_2024": {
+      "middot_unadj": {
+        "n_articles": 1503,
+        "n_dates": 173,
+        "coef_post_pp": 16.46,
+        "se_pp": 3.95,
+        "ci95_lo_pp": 8.71,
+        "ci95_hi_pp": 24.21,
+        "p_value_two_sided": 3.12e-05
+      },
+      "middot_log_len_adj": {
+        "n_articles": 1503,
+        "n_dates": 173,
+        "coef_post_pp": 11.29,
+        "se_pp": 3.3,
+        "ci95_lo_pp": 4.83,
+        "ci95_hi_pp": 17.75,
+        "p_value_two_sided": 0.0006127,
+        "coef_log_hangul_pp": 22.66
+      },
+      "any_or_per_unadj": {
+        "n_articles": 1503,
+        "n_dates": 173,
+        "coef_post_pp": 17.86,
+        "se_pp": 3.85,
+        "ci95_lo_pp": 10.32,
+        "ci95_hi_pp": 25.39,
+        "p_value_two_sided": 3.426e-06
+      },
+      "any_or_per_log_len_adj": {
+        "n_articles": 1503,
+        "n_dates": 173,
+        "coef_post_pp": 12.89,
+        "se_pp": 3.49,
+        "ci95_lo_pp": 6.05,
+        "ci95_hi_pp": 19.74,
+        "p_value_two_sided": 0.0002223,
+        "coef_log_hangul_pp": 21.74
+      },
+      "middot_early_only_log_len_adj": {
+        "n_articles": 1309,
+        "n_dates": 150,
+        "coef_post_pp": 7.77,
+        "se_pp": 4.11,
+        "ci95_lo_pp": -0.3,
+        "ci95_hi_pp": 15.83,
+        "p_value_two_sided": 0.05905,
+        "coef_log_hangul_pp": 21.71
+      },
+      "middot_late_only_log_len_adj": {
+        "n_articles": 1278,
+        "n_dates": 142,
+        "coef_post_pp": 15.86,
+        "se_pp": 4.01,
+        "ci95_lo_pp": 8.0,
+        "ci95_hi_pp": 23.73,
+        "p_value_two_sided": 7.72e-05,
+        "coef_log_hangul_pp": 21.64
+      }
+    },
+    "lpm_2025_2026_vs_1990_2024": {
+      "any_or_per_unadj": {
+        "n_articles": 4582,
+        "n_dates": 463,
+        "coef_post_pp": 20.44,
+        "se_pp": 3.2,
+        "ci95_lo_pp": 14.17,
+        "ci95_hi_pp": 26.7,
+        "p_value_two_sided": 1.606e-10
+      },
+      "any_or_per_log_len_adj": {
+        "n_articles": 4582,
+        "n_dates": 463,
+        "coef_post_pp": 14.97,
+        "se_pp": 2.93,
+        "ci95_lo_pp": 9.24,
+        "ci95_hi_pp": 20.71,
+        "p_value_two_sided": 3.119e-07,
+        "coef_log_hangul_pp": 21.53
+      }
+    },
+    "lpm_2025_2026_vs_2020_2024": {
+      "middot_log_len_adj": {
+        "n_articles": 938,
+        "n_dates": 113,
+        "coef_post_pp": 8.91,
+        "se_pp": 3.61,
+        "ci95_lo_pp": 1.83,
+        "ci95_hi_pp": 16.0,
+        "p_value_two_sided": 0.01365,
+        "coef_log_hangul_pp": 26.48
+      },
+      "any_or_per_log_len_adj": {
+        "n_articles": 938,
+        "n_dates": 113,
+        "coef_post_pp": 10.91,
+        "se_pp": 3.89,
+        "ci95_lo_pp": 3.28,
+        "ci95_hi_pp": 18.53,
+        "p_value_two_sided": 0.005053,
+        "coef_log_hangul_pp": 24.86
+      }
+    }
+  }
+}

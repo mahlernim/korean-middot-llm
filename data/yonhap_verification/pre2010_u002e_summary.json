@@ -1,0 +1,133 @@
+{
+  "source": "pre2010_u002e_mini_review",
+  "reviewer": "R1 (single blinded human rater)",
+  "codepoint": "U+002E",
+  "excluded_note": "Excludes 40 2005-2009 articles with U+318D > 0 in module_a_codepoints.jsonl (no overlap with Module C early_2005_2009_318D).",
+  "total_tokens": 40,
+  "completed_tokens": 40,
+  "missing_tokens": 0,
+  "invalid_tokens": 0,
+  "notes_count": 0,
+  "by_bin_5yr": {
+    "1990-1994": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 10,
+        "name_foreign_date": 0,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_k": 10,
+      "coord_pct_strict": 100.0,
+      "coord_ci95_lo_pct": 72.2,
+      "coord_ci95_hi_pct": 100.0,
+      "coord_pct_excl_uncertain": 100.0,
+      "coord_excl_uncertain_ci95_lo_pct": 72.2,
+      "coord_excl_uncertain_ci95_hi_pct": 100.0,
+      "coord_pct_uncertain_as_coord": 100.0,
+      "eligible_pop_n": 249
+    },
+    "1995-1999": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 8,
+        "name_foreign_date": 1,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_k": 8,
+      "coord_pct_strict": 80.0,
+      "coord_ci95_lo_pct": 49.0,
+      "coord_ci95_hi_pct": 94.3,
+      "coord_pct_excl_uncertain": 80.0,
+      "coord_excl_uncertain_ci95_lo_pct": 49.0,
+      "coord_excl_uncertain_ci95_hi_pct": 94.3,
+      "coord_pct_uncertain_as_coord": 80.0,
+      "eligible_pop_n": 220
+    },
+    "2000-2004": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 9,
+        "name_foreign_date": 0,
+        "header_table_list": 1,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_k": 9,
+      "coord_pct_strict": 90.0,
+      "coord_ci95_lo_pct": 59.6,
+      "coord_ci95_hi_pct": 98.2,
+      "coord_pct_excl_uncertain": 90.0,
+      "coord_excl_uncertain_ci95_lo_pct": 59.6,
+      "coord_excl_uncertain_ci95_hi_pct": 98.2,
+      "coord_pct_uncertain_as_coord": 90.0,
+      "eligible_pop_n": 179
+    },
+    "2005-2009": {
+      "n_tokens": 10,
+      "counts": {
+        "coordinate": 9,
+        "name_foreign_date": 1,
+        "header_table_list": 0,
+        "other_fp": 0,
+        "uncertain": 0
+      },
+      "coord_k": 9,
+      "coord_pct_strict": 90.0,
+      "coord_ci95_lo_pct": 59.6,
+      "coord_ci95_hi_pct": 98.2,
+      "coord_pct_excl_uncertain": 90.0,
+      "coord_excl_uncertain_ci95_lo_pct": 59.6,
+      "coord_excl_uncertain_ci95_hi_pct": 98.2,
+      "coord_pct_uncertain_as_coord": 90.0,
+      "eligible_pop_n": 114
+    }
+  },
+  "pooled_1990_2004": {
+    "n_tokens": 30,
+    "counts": {
+      "coordinate": 27,
+      "name_foreign_date": 1,
+      "header_table_list": 2,
+      "other_fp": 0,
+      "uncertain": 0
+    },
+    "coord_k": 27,
+    "coord_pct_strict": 90.0,
+    "coord_ci95_lo_pct": 74.4,
+    "coord_ci95_hi_pct": 96.5,
+    "coord_pct_excl_uncertain": 90.0,
+    "coord_excl_uncertain_ci95_lo_pct": 74.4,
+    "coord_excl_uncertain_ci95_hi_pct": 96.5,
+    "coord_pct_uncertain_as_coord": 90.0,
+    "eligible_pop_n": 648
+  },
+  "pooled_1990_2009": {
+    "n_tokens": 40,
+    "counts": {
+      "coordinate": 36,
+      "name_foreign_date": 2,
+      "header_table_list": 2,
+      "other_fp": 0,
+      "uncertain": 0
+    },
+    "coord_k": 36,
+    "coord_pct_strict": 90.0,
+    "coord_ci95_lo_pct": 76.9,
+    "coord_ci95_hi_pct": 96.0,
+    "coord_pct_excl_uncertain": 90.0,
+    "coord_excl_uncertain_ci95_lo_pct": 76.9,
+    "coord_excl_uncertain_ci95_hi_pct": 96.0,
+    "coord_pct_uncertain_as_coord": 90.0,
+    "eligible_pop_n": 762
+  },
+  "weighted_by_bin_pop_n": {
+    "1990_2004_strict_pct": 90.4,
+    "1990_2004_excl_uncertain_pct": 90.4,
+    "1990_2009_strict_pct": 90.4,
+    "1990_2009_excl_uncertain_pct": 90.4
+  }
+}

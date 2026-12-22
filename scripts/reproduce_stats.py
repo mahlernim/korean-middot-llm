@@ -37,18 +37,21 @@ def fe_cluster_ols(df: pd.DataFrame, y_col: str, x_cols: list[str], cluster_col:
         pos = sub.index.get_indexer(idx)
         s = X[pos].T @ resid[pos]
         meat += np.outer(s, s)
-    dfc = (G / max(1, G - 1)) * ((N - 1) / max(1, N - k - G))
+    # Match the original panel-specific finite-sample corrections.
+    absorbed = G if cluster_col == "journal_id" else 0
+    critical = 1.96 if cluster_col == "journal_id" else norm.ppf(0.975)
+    dfc = (G / (G - 1)) * ((N - 1) / (N - k - absorbed))
     XtX_inv = np.linalg.inv(XtX)
     vcov = dfc * (XtX_inv @ meat @ XtX_inv)
     se = np.sqrt(np.diag(vcov))
     out = {"n": int(N), "n_clusters": int(G), "coefs": {}}
     for i, col in enumerate(x_cols):
         z = float(beta[i] / se[i]) if se[i] > 0 else math.nan
-        p = float(2.0 * (1.0 - norm.cdf(abs(z)))) if not math.isnan(z) else math.nan
+        p = float(2.0 * norm.sf(abs(z))) if not math.isnan(z) else math.nan
         out["coefs"][col] = {
             "beta": float(beta[i]),
             "se": float(se[i]),
-            "ci95": [float(beta[i] - 1.96 * se[i]), float(beta[i] + 1.96 * se[i])],
+            "ci95": [float(beta[i] - critical * se[i]), float(beta[i] + critical * se[i])],
             "p": p,
         }
     return out
@@ -63,7 +66,39 @@ def run_its(df: pd.DataFrame, cluster_col: str, cut_idx: int, max_idx: int) -> d
     return fe_cluster_ols(sub, "has_middot", ["t", "post", "t_post", "log_hangul"], cluster_col)
 
 
+def its_summary():
+    """Table S3d. Apply the size threshold inside each estimation window."""
+    rows = []
+    for name, file, cluster, last in [
+        ("KCI academic abstracts", "panel_kci_abstracts.csv", "journal_id", 17),
+        ("Korean newspapers", "panel_news_articles.csv", "outlet_id", 16),
+    ]:
+        panel = pd.read_csv(DATA / file)
+        windows = [(10, 13), (11, 13), (14, last), (15, last)]
+        if last == 17:
+            windows.extend([(14, 16), (15, 16)])
+        for cut, end in windows:
+            fit = run_its(panel, cluster, cut, end)
+            level, slope = (fit["coefs"][key] for key in ("post", "t_post"))
+            label = f"{2018 + cut//2}H{1 + cut%2}"
+            if cut < 14:
+                label += " (placebo)"
+            elif end < last:
+                label += " (excl. 2026H2)"
+            rows.append(dict(corpus=name, cutoff_window=label, n_documents=fit["n"],
+                             n_entities=fit["n_clusters"], level_shift_pp=100*level["beta"],
+                             ci_lo_pp=100*level["ci95"][0], ci_hi_pp=100*level["ci95"][1],
+                             p_value=level["p"], slope_change_pp_per_halfyear=100*slope["beta"],
+                             slope_p_value=slope["p"]))
+    return pd.DataFrame(rows)
+
+
 def main() -> None:
+    table = its_summary()
+    pd.testing.assert_frame_equal(table, pd.read_csv(DATA / "summary_its_breaks.csv"),
+                                  check_exact=False, rtol=1e-7, atol=0)
+    print("Table S3d checked against article panels")
+    print(table.to_string(index=False))
     print("=== 1. Human Genre Stratification ===")
     hg = pd.read_csv(DATA / "summary_human_genres.csv")
     ev = hg[hg["tier"] == "Everyday digital"]
@@ -115,6 +150,7 @@ def main() -> None:
             tmp = base_cov.copy()
             tmp["model"] = m
             std_rates[m] = float(gee.predict(tmp).mean())
+    print("GEE max absolute difference (pp):", max(abs(std_rates[row.model]*100 - row.standardized_pct) for row in llm.itertuples()))
     obs_rates = resp.groupby("model")["has_middot"].mean().to_dict()
     ms = sorted(obs_rates)
     rho_re, _ = spearmanr([obs_rates[m] for m in ms], [std_rates[m] for m in ms])
@@ -139,12 +175,13 @@ def main() -> None:
     c_post = res_kfe["coefs"]["post"]
     print(f"KCI repeated journals (J={res_kfe['n_clusters']}, n={res_kfe['n']:,}): FE LPM = +{c_post['beta']*100:.2f} pp (95% CI {c_post['ci95'][0]*100:.2f} to {c_post['ci95'][1]*100:.2f}, P={c_post['p']:.2e})")
 
-    krep_no26h2 = krep[krep["half"] != "2026H2"].copy()
+    eligible = krep[(krep["half"] != "2026H2") & (krep["post"] == 1)].groupby("journal_id").size()
+    krep_no26h2 = krep[(krep["half"] != "2026H2") & krep["journal_id"].isin(eligible[eligible >= 5].index)].copy()
     res_kfe_no = fe_cluster_ols(krep_no26h2, "has_middot", ["post", "log_hangul"], "journal_id")
     c_no = res_kfe_no["coefs"]["post"]
     print(f"KCI excl. 2026H2 (J={res_kfe_no['n_clusters']}, n={res_kfe_no['n']:,}): FE LPM = +{c_no['beta']*100:.2f} pp (95% CI {c_no['ci95'][0]*100:.2f} to {c_no['ci95'][1]*100:.2f}, P={c_no['p']:.2e})")
 
-    for label, cut, mx in [("Placebo 2023H1", 10, 13), ("Placebo 2023H2", 11, 13), ("Real 2025H1", 14, 17), ("Real 2025H2", 15, 17)]:
+    for label, cut, mx in [("Placebo 2023H1", 10, 13), ("Placebo 2023H2", 11, 13), ("Cutoff 2025H1", 14, 17), ("Cutoff 2025H2", 15, 17)]:
         r = run_its(kci, "journal_id", cut, mx)
         lv, sl = r["coefs"]["post"], r["coefs"]["t_post"]
         print(f"  KCI ITS {label}: level={lv['beta']*100:+.2f} pp (P={lv['p']:.3g}), slope={sl['beta']*100:+.2f} pp/half (P={sl['p']:.3g})")
@@ -160,7 +197,7 @@ def main() -> None:
     res_nfe = fe_cluster_ols(nrep, "has_middot", ["post", "log_hangul"], "outlet_id")
     cn = res_nfe["coefs"]["post"]
     print(f"News repeated outlets (O={res_nfe['n_clusters']}, n={res_nfe['n']:,}): FE LPM = +{cn['beta']*100:.2f} pp (95% CI {cn['ci95'][0]*100:.2f} to {cn['ci95'][1]*100:.2f}, P={cn['p']:.3f})")
-    for label, cut, mx in [("Placebo 2023H1", 10, 13), ("Placebo 2023H2", 11, 13), ("Real 2025H1", 14, 16), ("Real 2025H2", 15, 16)]:
+    for label, cut, mx in [("Placebo 2023H1", 10, 13), ("Placebo 2023H2", 11, 13), ("Cutoff 2025H1", 14, 16), ("Cutoff 2025H2", 15, 16)]:
         r = run_its(nw, "outlet_id", cut, mx)
         lv, sl = r["coefs"]["post"], r["coefs"]["t_post"]
         print(f"  News ITS {label}: level={lv['beta']*100:+.2f} pp (P={lv['p']:.3g}), slope={sl['beta']*100:+.2f} pp/half (P={sl['p']:.3g})")
@@ -170,5 +207,62 @@ def main() -> None:
     print(f"Reasoning models: {len(rm)}, all final > reasoning: {bool((rm['diff_pp'] > 0).all())}, max diff = +{rm['diff_pp'].max():.1f} pp")
 
 
+
+    print("\n=== 7. Within-Model Paired Contrasts (from panel_within_model_experiments.csv) ===")
+    wm = pd.read_csv(DATA / "panel_within_model_experiments.csv")
+    wm["has_middot"] = (wm["middot_count"] > 0).astype(int)
+    for exp_lbl, c1, c2 in [
+        ("Register and prohibition", "Conversational", "Report style"),
+        ("Length and format", "300-500 characters", "Single paragraph (no lists)"),
+        ("Source availability", "QA (with source)", "QA (no source)"),
+    ]:
+        sub = wm[wm["experiment"] == exp_lbl]
+        keys = ["model", "item_id", "repeat"]
+        pairs = sub[sub.condition == c1].merge(sub[sub.condition == c2], on=keys, validate="1:1")
+        cap = pairs[["hangul_chars_x","hangul_chars_y"]].min(axis=1)
+        for mode in ("full", "equal length"):
+            use = pairs.copy()
+            for side in ("x","y"):
+                hit = use["first_right_syllable_" + side]
+                assert hit.notna().all() and (hit.gt(0) == use["has_middot_" + side]).all()
+                if mode == "equal length":
+                    use["has_middot_" + side] = (hit.gt(0) & hit.le(cap)).astype(int)
+            if mode == "equal length":
+                use = use[cap >= 50]
+            use["delta"] = use.has_middot_y - use.has_middot_x
+            delta = use.groupby(["item_id","model"]).delta.mean().groupby(level=0).mean().to_numpy()
+            boot = np.random.default_rng(20261213).choice(delta, (10000,len(delta))).mean(axis=1)
+            lo, hi = np.quantile(100 * boot, [.025,.975])
+            print(f"  {c2} minus {c1}, {mode}: {len(use)} pairs, {100*delta.mean():+.2f} pp ({lo:.2f}, {hi:.2f})")
+    o3_ban = wm[(wm["experiment"] == "Register and prohibition") & (wm["model"] == "o3-2025-04-16")]
+    c3 = o3_ban[o3_ban["condition"] == "Explicit prohibition"].set_index("item_id")["has_middot"]
+    c4 = o3_ban[o3_ban["condition"] == "Prohibition with alternatives"].set_index("item_id")["has_middot"]
+    lost = int(((c3 == 1) & (c4 == 0)).sum())
+    gained = int(((c3 == 0) & (c4 == 1)).sum())
+    p_o3 = binomtest(min(lost, gained), lost + gained, 0.5).pvalue
+    print(f"  o3 Explicit prohibition vs. with alternatives: lost={lost}, gained={gained}, exact McNemar P={p_o3:.6f}")
+
+    print("\n=== 8. Repeated Usage (>=3 middle dots) in Pre-LLM GitHub vs. Seven Post-Spring-2025 Anchor Models ===")
+    gh_panel = pd.read_csv(DATA / "panel_github_issues.csv")
+    gh_pre = gh_panel[gh_panel["half"].isin([f"{y}H{h}" for y in range(2018, 2023) for h in (1, 2)])]
+    gh_ge3 = int((gh_pre["middot_count"] >= 3).sum())
+    print(f"  GitHub 2018-2022 (>=3 dots): {gh_ge3}/{len(gh_pre)} ({100.0 * gh_ge3 / len(gh_pre):.2f}%)")
+    bench_panel = pd.read_csv(DATA / "panel_llm_benchmark_responses.csv")
+    anchors = [
+        "mistralai/mistral-large-4-0", "claude-sonnet-5-5", "gemini-4-hydrogen",
+        "upstage/solar-pro4", "deepseek/deepseek-v4.1-flash-1017", "qwen/qwen4-max", "o3-2025-04-16",
+    ]
+    rates = []
+    for mid in anchors:
+        sub = bench_panel[bench_panel["model"] == mid]
+        pct = 100.0 * (sub["middot_count"] >= 3).mean()
+        rates.append((mid, pct))
+    print(f"  Seven post-spring-2025 anchors (>=3 dots): min={min(r[1] for r in rates):.2f}% ({min(rates, key=lambda x: x[1])[0]}), max={max(r[1] for r in rates):.2f}% ({max(rates, key=lambda x: x[1])[0]})")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if sys.argv[1:] == ["--write-its"]:
+        its_summary().to_csv(DATA / "summary_its_breaks.csv", index=False)
+    else:
+        main()

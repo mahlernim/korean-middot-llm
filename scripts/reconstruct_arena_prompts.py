@@ -51,11 +51,15 @@ def main() -> None:
     bundle = json.loads(BUNDLE.read_text(encoding="utf-8"))
     id_to_prompt = load_arena_lookup(args.local_arena_json)
 
-    for key, out_name in [
-        ("benchmark_prompts_200", "benchmark_prompts_200.jsonl"),
-        ("replication_prompts_150", "replication_prompts_150.jsonl"),
-    ]:
-        entries = bundle[key]
+    aux_path = ROOT / "data" / "auxiliary_prompt_identifiers.json"
+    pairs = [
+        (bundle, "benchmark_prompts_200", "benchmark_prompts_200.jsonl"),
+        (bundle, "replication_prompts_150", "replication_prompts_150.jsonl"),
+    ]
+    if aux_path.is_file():
+        pairs.append((json.loads(aux_path.read_text(encoding="utf-8")), "symbol_exposure_prompts_40", "symbol_exposure_prompts_40.jsonl"))
+    for src_obj, key, out_name in pairs:
+        entries = src_obj[key]
         recovered = []
         for item in entries:
             rid = item["arena_row_id"]
